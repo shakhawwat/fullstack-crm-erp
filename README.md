@@ -1,3 +1,4 @@
+
 # Full-Stack CRM & ERP
 
 A full-stack CRM and ERP platform designed for managing sales, invoices, inventory, purchases, customers, suppliers, finance, HR operations, loans, rewards, reporting, and role-based business operations.
