@@ -1,20 +1,66 @@
-# Full-Stack CRM & ERP System
+<div align="center">
 
-<p align="center">
-  <strong>Production-oriented business management platform for Sales, Inventory, Finance, HR, Loans, Rewards, Reporting, and Role-Based Administration.</strong>
-</p>
+# 🚀 Full-Stack CRM & ERP System
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express.js-4.x-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-  <img src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-</p>
+### Complete Business Operations Platform
+
+**Sales • Inventory • Finance • HR • Loans • Rewards • Reporting • Role-Based Administration**
+
+<br>
+
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-Open_Application-16A34A?style=for-the-badge)](https://erp.mslitontraders.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shakhawwat/fullstack-crm-erp)
+
+<br>
+
+<img src="https://img.shields.io/badge/Node.js-20.x-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express.js-4.x-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js">
+<img src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Auth-JWT-8A2BE2?style=flat-square" alt="JWT">
+<img src="https://img.shields.io/badge/API-REST-0EA5E9?style=flat-square" alt="REST API">
+<img src="https://img.shields.io/badge/Architecture-Modular_Monolith-2563EB?style=flat-square" alt="Architecture">
+
+<br><br>
+
+**Production-oriented CRM & ERP platform designed to centralize complete business operations in one application.**
+
+</div>
 
 ---
 
-## Overview
+# 🌐 Live Demo
+
+> ## Try the complete CRM & ERP system online
+>
+> **Live Application:** [https://erp.mslitontraders.com/](https://erp.mslitontraders.com/)
+
+### 🔐 Demo Administrator Access
+
+| Field | Demo Credential |
+| --- | --- |
+| 📧 **Email** | `admin@msliton.local` |
+| 🔑 **Password** | `Admin@123456` |
+| 🛡️ **Role** | `Admin` |
+
+<div align="center">
+
+## 👉 [OPEN LIVE CRM & ERP DEMO](https://erp.mslitontraders.com/)
+
+</div>
+
+> **Demo Environment:** The credentials above are intentionally provided for exploring the public demonstration system.
+
+---
+
+## 🧩 Core Modules
+
+`Dashboard` • `Sales` • `Invoices` • `Customers` • `Suppliers` • `Purchases` • `Inventory` • `Expenses` • `Banking` • `Mobile Banking` • `Loans` • `Mistri Rewards` • `Reward Tokens` • `HR & Payroll` • `Reports` • `Users` • `Roles & Permissions`
+
+---
+
+# Overview
 
 **Full-Stack CRM & ERP** is a complete business-management platform designed to centralize daily operational workflows inside one system.
 
@@ -22,23 +68,23 @@ It combines CRM, ERP, accounting-oriented operations, stock management, workforc
 
 The application uses a **modular monolithic architecture** with:
 
-- a responsive HTML/CSS/JavaScript frontend;
-- Node.js and Express.js backend;
-- MongoDB with Mongoose;
-- JWT authentication;
-- granular Role-Based Access Control;
-- same-origin REST API architecture;
-- inventory movement tracking;
-- bank and mobile-banking transaction ledgers;
-- loan repayment and reversal workflows;
-- Mistri reward management;
-- reward-token inventory and audit history;
-- HR and payroll management;
-- operational reports and analytics.
+- responsive HTML/CSS/JavaScript frontend
+- Node.js and Express.js backend
+- MongoDB with Mongoose
+- JWT authentication
+- granular Role-Based Access Control
+- same-origin REST API architecture
+- inventory movement tracking
+- bank and mobile-banking transaction ledgers
+- loan repayment and reversal workflows
+- Mistri reward management
+- reward-token inventory and audit history
+- HR and payroll management
+- operational reports and analytics
 
 ---
 
-# Key Features
+# ✨ Key Features
 
 ## Sales & CRM
 
@@ -46,13 +92,17 @@ The application uses a **modular monolithic architecture** with:
 - Customer balance and due tracking
 - Invoice creation and editing
 - Invoice payments
-- Printable invoice and payment receipt support
-- Customer search and product lookup
+- Printable invoice support
+- Printable payment receipts
+- Customer search
+- Product lookup
 - Previous due calculation
 - Payment-only invoice handling
 - Sales returns
 - Customer due adjustment
-- Cash, bank and mobile-banking refund workflows
+- Cash refund workflows
+- Bank refund workflows
+- Mobile-banking refund workflows
 - Store-credit support
 - Mistri reference support
 
@@ -61,9 +111,12 @@ The application uses a **modular monolithic architecture** with:
 ## Inventory Management
 
 - Product management
-- Product ID and barcode support
-- Categories and sizes
-- Purchase price and sale price
+- Product ID support
+- Barcode support
+- Product categories
+- Product sizes
+- Purchase price
+- Sale price
 - Opening stock
 - Current stock
 - Minimum stock threshold
@@ -72,8 +125,8 @@ The application uses a **modular monolithic architecture** with:
 - Out-of-stock monitoring
 - Stock IN / OUT movements
 - Manual stock adjustments
-- Damage stock
-- Expired stock
+- Damage stock management
+- Expired stock management
 - Correction history
 - Barcode lookup
 - Stock valuation reporting
@@ -91,16 +144,20 @@ The application uses a **modular monolithic architecture** with:
 - Transport cost
 - Supplier bank information
 - Supplier mobile-banking information
-- Purchase summary and reporting
+- Purchase summary
+- Purchase reporting
 
 ---
 
-## Financial Management
+# 💳 Financial Management
 
-### Bank Management
+## Bank Management
 
 - Multiple bank accounts
-- Current / Savings / Loan / Other account types
+- Current accounts
+- Savings accounts
+- Loan accounts
+- Other account types
 - Credit transactions
 - Debit transactions
 - Current balance calculation
@@ -112,9 +169,11 @@ The application uses a **modular monolithic architecture** with:
 - Transaction history
 - Bank statement data
 
-### Mobile Banking
+---
 
-Supports:
+## Mobile Banking
+
+Supported providers include:
 
 - bKash
 - Nagad
@@ -139,7 +198,7 @@ Features include:
 
 ---
 
-## Loan Management
+# 💰 Loan Management
 
 Supports both:
 
@@ -177,7 +236,7 @@ Loan functionality includes:
 
 ---
 
-## Mistri Management
+# 👷 Mistri Management
 
 - Mistri directory
 - Phone-based identity
@@ -185,7 +244,8 @@ Loan functionality includes:
 - Category
 - Rating
 - Profile photo
-- NID front/back images
+- NID front image
+- NID back image
 - Mistri portal
 - Portal user creation
 - Memo-based reward calculation
@@ -195,11 +255,11 @@ Loan functionality includes:
 - Reward balance
 - Memo-reference history
 
-The Mistri reward subsystem is maintained separately from the physical Reward Token subsystem.
+The **Mistri reward subsystem** is maintained separately from the physical **Reward Token subsystem**.
 
 ---
 
-## Reward Token Management
+# 🏆 Reward Token Management
 
 - Reward companies
 - Company codes
@@ -238,9 +298,9 @@ Cancelled
 
 ---
 
-## HR Management
+# 👥 HR Management
 
-### Employee Management
+## Employee Management
 
 - Employee ID
 - Department
@@ -251,7 +311,7 @@ Cancelled
 - Emergency contact
 - Employee status
 
-### Attendance
+## Attendance
 
 - Present
 - Absent
@@ -262,7 +322,7 @@ Cancelled
 - Check-out
 - Overtime
 
-### Leave
+## Leave
 
 - Casual leave
 - Sick leave
@@ -271,7 +331,7 @@ Cancelled
 - Approval workflow
 - Rejection workflow
 
-### Payroll
+## Payroll
 
 - Basic salary
 - Allowances
@@ -285,7 +345,7 @@ Cancelled
 
 ---
 
-## Reports & Analytics
+# 📊 Reports & Analytics
 
 The system provides operational reports directly from source-of-truth transaction data.
 
@@ -305,11 +365,11 @@ Available reporting modules include:
 
 ---
 
-# Role-Based Access Control
+# 🔐 Role-Based Access Control
 
 The application contains a granular permission engine.
 
-Example permission groups:
+Permission groups include:
 
 ```text
 Dashboard
@@ -369,10 +429,11 @@ Administrative roles receive full system access.
 
 ---
 
-# System Architecture
+# 🏗️ System Architecture
 
 ```mermaid
 flowchart TB
+
     USER[User / Administrator]
     USER --> UI[HTML / CSS / JavaScript Frontend]
 
@@ -415,7 +476,7 @@ Detailed documentation:
 
 ---
 
-# Database Architecture
+# 🗄️ Database Architecture
 
 The application uses **MongoDB + Mongoose**.
 
@@ -433,6 +494,7 @@ It combines:
 
 ```mermaid
 erDiagram
+
     CUSTOMER ||--o{ INVOICE : creates
     MISTRI ||--o{ INVOICE : referenced_by
 
@@ -510,7 +572,7 @@ Event
 
 ---
 
-# Technology Stack
+# 🛠️ Technology Stack
 
 | Layer | Technology |
 | --- | --- |
@@ -533,12 +595,13 @@ Event
 
 ---
 
-# Repository Structure
+# 📁 Repository Structure
 
 ```text
 fullstack-crm-erp/
 │
 ├── MS_Liton_CRM_Frontend/
+│   │
 │   └── frontend/
 │       ├── assets/
 │       ├── css/
@@ -564,6 +627,7 @@ fullstack-crm-erp/
 │       └── settings.html
 │
 ├── MS_Liton_CRM_Backend/
+│   │
 │   ├── config/
 │   ├── controllers/
 │   ├── middleware/
@@ -572,6 +636,7 @@ fullstack-crm-erp/
 │   ├── scripts/
 │   ├── utils/
 │   ├── docs/
+│   │
 │   ├── index.js
 │   ├── package.json
 │   ├── package-lock.json
@@ -591,7 +656,7 @@ fullstack-crm-erp/
 
 ---
 
-# API Architecture
+# 🔌 API Architecture
 
 The frontend communicates through:
 
@@ -630,10 +695,11 @@ For the complete endpoint map, see:
 
 ---
 
-# Sales Workflow
+# 🧾 Sales Workflow
 
 ```mermaid
 flowchart LR
+
     CUSTOMER[Customer]
     PRODUCT[Product]
 
@@ -656,10 +722,11 @@ flowchart LR
 
 ---
 
-# Inventory Workflow
+# 📦 Inventory Workflow
 
 ```mermaid
 flowchart LR
+
     PURCHASE[Purchase]
     PURCHASE -->|IN| MOVEMENT[Stock Movement]
 
@@ -677,10 +744,11 @@ flowchart LR
 
 ---
 
-# Loan & Financial Workflow
+# 💵 Loan & Financial Workflow
 
 ```mermaid
 flowchart LR
+
     LOAN[Loan]
     LOAN --> PAYMENT[Loan Payment]
 
@@ -697,7 +765,7 @@ flowchart LR
 
 ---
 
-# Security Design
+# 🛡️ Security Design
 
 Security controls include:
 
@@ -719,11 +787,11 @@ Security controls include:
 - transaction-aware business operations
 - idempotency records for critical workflows
 
-Sensitive values must never be committed to Git.
+Sensitive infrastructure values must never be committed to Git.
 
 ---
 
-# Environment Configuration
+# ⚙️ Environment Configuration
 
 Create:
 
@@ -755,14 +823,16 @@ ADMIN_FORCE_RESET=false
 
 ---
 
-# Installation
+# 🚀 Installation
 
-## 1. Clone
+## 1. Clone Repository
 
 ```bash
 git clone https://github.com/shakhawwat/fullstack-crm-erp.git
 cd fullstack-crm-erp
 ```
+
+---
 
 ## 2. Prepare Unified Runtime
 
@@ -774,11 +844,15 @@ Copy the frontend package:
 cp -r MS_Liton_CRM_Frontend/frontend MS_Liton_CRM_Backend/frontend
 ```
 
+---
+
 ## 3. Enter Backend
 
 ```bash
 cd MS_Liton_CRM_Backend
 ```
+
+---
 
 ## 4. Install Dependencies
 
@@ -786,13 +860,22 @@ cd MS_Liton_CRM_Backend
 npm install
 ```
 
+---
+
 ## 5. Configure Environment
 
 ```bash
 cp .env.example .env
 ```
 
-Update the MongoDB URI, JWT secret, and administrator credentials.
+Update:
+
+- MongoDB URI
+- JWT secret
+- administrator configuration
+- CORS configuration
+
+---
 
 ## 6. Start Application
 
@@ -808,11 +891,15 @@ Production:
 npm start
 ```
 
+---
+
 ## Application URL
 
 ```text
 http://localhost:5000
 ```
+
+---
 
 ## Health Check
 
@@ -832,7 +919,15 @@ Expected healthy response:
 
 ---
 
-# Docker Deployment
+# 🐳 Docker Deployment
+
+The backend repository contains:
+
+```text
+Dockerfile
+docker-compose.yml
+.dockerignore
+```
 
 Build and start:
 
@@ -840,7 +935,7 @@ Build and start:
 docker compose up -d --build
 ```
 
-Check container:
+Check containers:
 
 ```bash
 docker compose ps
@@ -860,7 +955,7 @@ node:20-bookworm-slim
 
 ---
 
-# Application Screenshots
+# 📸 Application Screenshots
 
 Screenshots can be maintained inside:
 
@@ -893,11 +988,11 @@ Example:
 ![Dashboard](docs/screenshots/02-dashboard.png)
 ```
 
-> Portfolio screenshots should contain only demo/sanitized business data.
+> Portfolio screenshots should contain only demo or sanitized business data.
 
 ---
 
-# Engineering Highlights
+# 💡 Engineering Highlights
 
 This project demonstrates practical implementation of:
 
@@ -918,7 +1013,7 @@ This project demonstrates practical implementation of:
 
 ---
 
-# Documentation
+# 📚 Documentation
 
 | Document | Description |
 | --- | --- |
@@ -931,58 +1026,60 @@ This project demonstrates practical implementation of:
 # Current Architecture
 
 ```text
-Client
-  │
-  ▼
+Client / Browser
+      │
+      ▼
 Static Frontend
-  │
-  │ /api
-  ▼
+      │
+      │ /api
+      ▼
 Express API
-  │
-  ├── Authentication
-  ├── Permission Middleware
-  ├── Business Routes
-  ├── Domain Services
-  ├── Transaction Utilities
-  │
-  ▼
+      │
+      ├── Authentication
+      ├── Permission Middleware
+      ├── Business Routes
+      ├── Domain Services
+      ├── Transaction Utilities
+      │
+      ▼
 Mongoose
-  │
-  ▼
+      │
+      ▼
 MongoDB
 ```
 
 ---
 
-# Project Status
+# ✅ Project Status
 
-- ✅ Authentication
-- ✅ Customers
-- ✅ Sales & Invoice
-- ✅ Invoice Payments
-- ✅ Sales Returns
-- ✅ Suppliers
-- ✅ Purchases
-- ✅ Inventory
-- ✅ Stock Movement
-- ✅ Expenses
-- ✅ Bank Management
-- ✅ Mobile Banking
-- ✅ Loans
-- ✅ Mistri Management
-- ✅ Mistri Rewards
-- ✅ Reward Tokens
-- ✅ HR Management
-- ✅ Reports
-- ✅ Users
-- ✅ Roles & Permissions
-- ✅ Events
-- ✅ Docker Deployment
+| Module | Status |
+| --- | --- |
+| Authentication | ✅ Implemented |
+| Customers | ✅ Implemented |
+| Sales & Invoice | ✅ Implemented |
+| Invoice Payments | ✅ Implemented |
+| Sales Returns | ✅ Implemented |
+| Suppliers | ✅ Implemented |
+| Purchases | ✅ Implemented |
+| Inventory | ✅ Implemented |
+| Stock Movement | ✅ Implemented |
+| Expenses | ✅ Implemented |
+| Bank Management | ✅ Implemented |
+| Mobile Banking | ✅ Implemented |
+| Loans | ✅ Implemented |
+| Mistri Management | ✅ Implemented |
+| Mistri Rewards | ✅ Implemented |
+| Reward Tokens | ✅ Implemented |
+| HR Management | ✅ Implemented |
+| Reports | ✅ Implemented |
+| Users | ✅ Implemented |
+| Roles & Permissions | ✅ Implemented |
+| Events | ✅ Implemented |
+| Docker Deployment | ✅ Implemented |
 
 ---
 
-# Future Improvements
+# 🔮 Future Improvements
 
 Potential future enhancements:
 
@@ -999,9 +1096,9 @@ Potential future enhancements:
 
 ---
 
-# Security
+# 🔒 Repository Security
 
-This public repository intentionally excludes:
+This public repository intentionally excludes sensitive deployment information such as:
 
 ```text
 .env
@@ -1014,20 +1111,39 @@ node_modules
 deployment secrets
 ```
 
-If deploying the project, create your own secure environment configuration.
+The credentials shown in the **Live Demo** section are intentionally published for the demo application only.
+
+When deploying your own instance, create a separate secure environment configuration.
 
 ---
 
-# Author
+# 👨‍💻 Author
 
-### Md. Shakhawat Hossain
+## Md. Shakhawat Hossain
 
-Applied AI & Software Engineer
+**Applied AI & Software Engineer**
 
 GitHub: [github.com/shakhawwat](https://github.com/shakhawwat)
 
 ---
 
-<p align="center">
-  <strong>Full-Stack CRM & ERP — Business Operations, Inventory, Finance, HR and Reporting in One Platform.</strong>
-</p>
+<div align="center">
+
+### 🚀 Full-Stack CRM & ERP
+
+**Business Operations • Inventory • Finance • HR • Loans • Rewards • Reporting**
+
+<br>
+
+[![Live Demo](https://img.shields.io/badge/OPEN_LIVE_DEMO-erp.mslitontraders.com-16A34A?style=for-the-badge)](https://erp.mslitontraders.com/)
+
+<br>
+
+**Demo Login:** `admin@msliton.local`  
+**Password:** `Admin@123456`
+
+<br>
+
+Built with **Node.js • Express.js • MongoDB • JavaScript • Docker**
+
+</div>
