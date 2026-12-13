@@ -1,0 +1,12 @@
+{
+  "stylesheetLoaded": true,
+  "apis200": [
+    "invoices",
+    "dashboard/summary",
+    "reports/sales"
+  ],
+  "consoleErrors": [],
+  "businessDocumentsUnchangedDuringVerification": true,
+  "productionWrites": 0,
+  "olderFeatureTaskBaseline": "Mismatch: current invoice and invoiceOperation records differ from earlier feature-task snapshot"
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Mobile Banking</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=bank-npsb-cheque-1" />
+  <link rel="stylesheet" href="css/replacement-navbar.css?v=source-menu-v1" />
+  <link rel="stylesheet" href="css/right-popup-panel.css?v=right-panel-v1">
+  <link rel="stylesheet" href="css/mobile-bottom-navigation.css?v=mobile-bottom-v1">
+  <link rel="stylesheet" href="css/business-modules.css?v=hr-mobile-bank-v1">
+  <link rel="stylesheet" href="css/language-manager.css?v=bn-language-v2">
+  <link rel="stylesheet" href="css/theme.css?v=enterprise-v1">
+</head>
+<body data-page="mobile-banking">
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand-box"><img src="assets/images/logo.jpg" alt="logo"><div><h2>MS LITON</h2><p>TRADERS</p></div></div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" data-nav="dashboard"><i class="bi bi-house-door-fill"></i><span>Dashboard</span></a>
+      <a href="customers.html" data-nav="customers"><i class="bi bi-people-fill"></i><span>Customers</span></a>
+      <a href="invoices.html" data-nav="invoices"><i class="bi bi-receipt-cutoff"></i><span>Invoices</span></a>
+      <a href="suppliers.html" data-nav="suppliers"><i class="bi bi-truck"></i><span>Suppliers</span></a>
+      <a href="purchases.html" data-nav="purchases"><i class="bi bi-box-seam"></i><span>Purchases</span></a>
+      <a href="stock.html" data-nav="stock"><i class="bi bi-boxes"></i><span>Stock</span></a>
+      <a href="expenses.html" data-nav="expenses"><i class="bi bi-wallet2"></i><span>Expense</span></a>
+      <a href="bank-management.html" data-nav="bank-management"><i class="bi bi-bank"></i><span>Bank</span></a>
+      <a href="mobile-banking.html" data-nav="mobile-banking"><i class="bi bi-phone"></i><span>Mobile Banking</span></a>
+      <a href="loans.html" data-nav="loans"><i class="bi bi-cash-coin"></i><span>Loan</span></a>
+      <a href="reward-tokens.html" data-nav="reward-tokens"><i class="bi bi-award"></i><span>Reward Tokens</span></a>
+      <a href="reports.html" data-nav="reports"><i class="bi bi-graph-up-arrow"></i><span>Reports</span></a>
+      <a href="events.html" data-nav="events"><i class="bi bi-calendar-event"></i><span>Event</span></a>
+      <a href="mistris.html" data-nav="mistris"><i class="bi bi-person-gear"></i><span>Mistri</span></a>
+      <a href="hr-management.html" data-nav="hr-management"><i class="bi bi-person-vcard"></i><span>HR Management</span></a>
+      <a href="settings.html" data-nav="settings"><i class="bi bi-sliders"></i><span>Settings</span></a>
+    </nav>
+    <button class="logout-sidebar" id="logoutBtn"><i class="bi bi-box-arrow-left"></i> Logout</button>
+  </aside>
+  <main class="content-area">
+    <header class="topbar">
+      <div><h1 id="topbarTitle">Mobile Banking</h1><p>Gaibandha Main Branch</p></div>
+      <div class="topbar-actions"><button class="circle-icon"><i class="bi bi-bell"></i></button><button class="circle-icon settings-top-btn"><i class="bi bi-gear"></i></button><button class="user-chip" id="userChip"><i class="bi bi-person-circle"></i><span id="currentUserName">User</span></button></div>
+    </header>
+    <section class="page-content">
+      <div class="module-hero">
+        <div><h2>Mobile Banking Management</h2><p>bKash, Nagad, Rocket, Upay and other wallet balances and transactions</p></div>
+        <div class="module-actions bank-module-links">
+          <a class="btn btn-outline-secondary" href="bank-management.html" data-permission="bank.view"><i class="bi bi-bank"></i> Bank Accounts</a>
+          <button class="btn btn-primary" id="newMobileBankAccountBtn" data-permission="mobile_banking.create"><i class="bi bi-plus-circle"></i> Add Wallet</button>
+          <button class="btn btn-outline-primary" id="newMobileBankTransactionBtn" data-permission="mobile_banking.create"><i class="bi bi-arrow-left-right"></i> Add Transaction</button>
+          <button class="btn btn-outline-secondary" id="refreshMobileBankBtn"><i class="bi bi-arrow-clockwise"></i> Refresh</button>
+        </div>
+      </div>
+      <div class="module-summary-grid" id="mobileBankSummaryCards"><div class="module-empty">Loading mobile banking summary...</div></div>
+      <div class="module-tabs" role="tablist" aria-label="Mobile banking sections">
+        <button class="module-tab active" type="button" data-mobile-bank-tab="accounts"><i class="bi bi-phone"></i> Wallet Accounts</button>
+        <button class="module-tab" type="button" data-mobile-bank-tab="transactions"><i class="bi bi-arrow-left-right"></i> Transactions</button>
+      </div>
+      <div class="module-panel">
+        <div class="module-filter" id="mobileBankFilterArea"></div>
+        <div class="module-panel-head"><div><h3 id="mobileBankPanelTitle">Wallet Accounts</h3><span id="mobileBankPanelSubtitle">Mobile financial service accounts and live balances</span></div></div>
+        <div id="mobileBankContent"><div class="module-empty"><i class="bi bi-hourglass-split"></i>Loading records...</div></div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast-container position-fixed top-0 end-0 p-3" id="toastContainer"></div>
+<div class="modal fade" id="mainModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content" id="mainModalContent"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js?v=unified-1"></script>
+<script src="js/app.js?v=loan-v1"></script>
+<script src="js/mobile-banking.js?v=fetch-fix-v2"></script>
+<script src="js/mobile-bottom-navigation.js?v=loan-v1"></script>
+<script src="js/language-manager.js?v=bn-language-v2"></script>
+</body>
+</html>

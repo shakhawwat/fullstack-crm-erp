@@ -1,0 +1,8 @@
+{
+  "existingFilesChanged": [
+    "frontend/invoices.html",
+    "frontend/js/invoices.js"
+  ],
+  "newCss": "frontend/css/invoice-reference-active.css",
+  "backendModelsRoutesSharedStylesUnchanged": true
+}

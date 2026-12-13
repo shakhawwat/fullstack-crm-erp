@@ -1,0 +1,32 @@
+const express = require('express');
+const Loan = require('../models/loan');
+const service = require('../utils/loanService');
+const asyncHandler = require('../utils/asyncHandler');
+const { requirePermission } = require('../middleware/auth');
+const { validateObjectIdParam } = require('../utils/api');
+const { pagination, escapeRegex } = require('../utils/pagination');
+const Bank = require('../models/bankAccount');
+const Mobile = require('../models/mobileAccount');
+const router = express.Router();
+router.get('/summary', requirePermission('loans.view'), asyncHandler(async (req,res) => res.json({ success:true, data:await service.summary(req.query) })));
+router.get('/options', requirePermission('loans.view'), asyncHandler(async (req,res) => {
+  const type = req.query.partyType;
+  const rx = new RegExp(escapeRegex(String(req.query.search || '').slice(0,100)), 'i');
+  const parties = service.partyModels[type] ? await service.partyModels[type].find({ $or:[{ name:rx },{ phone:rx }] }).select('name phone address').limit(50).lean() : [];
+  const [banks,mobile] = await Promise.all([Bank.find({status:'Active'}).select('bankName accountName accountNumber').lean(),Mobile.find({status:'Active'}).select('provider accountName accountNumber').lean()]);
+  res.json({success:true,data:{parties,banks,mobile}});
+}));
+router.get('/', requirePermission('loans.view'), asyncHandler(async (req,res) => {
+  const { page,limit,skip } = pagination(req);
+  const result = await Loan.aggregate([...service.pipeline(req.query),{ $sort:{ startDate:-1,_id:-1 } },{ $facet:{ rows:[{ $skip:skip },{ $limit:limit+1 }], count:[{ $count:'total' }] } }]);
+  const rows = result[0].rows;
+  res.json({success:true,data:rows.slice(0,limit),page,limit,hasMore:rows.length>limit,total:result[0].count[0]?.total || 0});
+}));
+router.post('/', requirePermission('loans.create'), asyncHandler(async (req,res) => res.status(201).json({success:true,data:await service.create(req)})));
+router.get('/:id/statement', requirePermission('loans.print'), validateObjectIdParam(), asyncHandler(async (req,res) => res.json({success:true,data:await service.details(req.params.id)})));
+router.get('/:id/payments', requirePermission('loans.view'), validateObjectIdParam(), asyncHandler(async (req,res) => res.json({success:true,data:(await service.details(req.params.id)).payments})));
+router.get('/:id', requirePermission('loans.view'), validateObjectIdParam(), asyncHandler(async (req,res) => res.json({success:true,data:await service.details(req.params.id)})));
+router.put('/:id', requirePermission('loans.edit'), validateObjectIdParam(), asyncHandler(async (req,res) => res.json({success:true,data:await service.edit(req)})));
+router.post('/:id/payments', requirePermission('loans.payment'), validateObjectIdParam(), asyncHandler(async (req,res) => res.status(201).json({success:true,data:await service.repay(req)})));
+router.post('/:id/cancel', requirePermission('loans.cancel'), validateObjectIdParam(), asyncHandler(async (req,res) => res.json({success:true,data:await service.cancel(req)})));
+module.exports = router;

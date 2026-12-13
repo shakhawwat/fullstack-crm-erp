@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "width": 1920,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 1440,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 1366,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 1024,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 768,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 430,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 390,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 360,
+      "outerOverflow": false,
+      "saveVisible": true
+    }
+  ],
+  "colors": {
+    "ivSave": "rgb(37, 99, 235)",
+    "ivSavePrint": "rgb(36, 54, 77)"
+  },
+  "conditionalAccountsVisible": true,
+  "editStylingUnchanged": true,
+  "consoleErrors": [],
+  "productionWrites": 0
+}

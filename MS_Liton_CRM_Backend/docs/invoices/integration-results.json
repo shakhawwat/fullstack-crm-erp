@@ -1,0 +1,178 @@
+{
+  "validatedAt": "2026-10-10T15:46:57.051Z",
+  "isolatedDatabase": true,
+  "productionRecordsUntouched": true,
+  "results": [
+    {
+      "name": "Basic 1000/100/900/1900/500/1400 formula, customer balance and one stock OUT",
+      "result": "PASS"
+    },
+    {
+      "name": "Previous due excluded from Dashboard / discounted Sales Report",
+      "result": "PASS"
+    },
+    {
+      "name": "Payment-only 5000 − 2000 = 3000; zero revenue, stock and reward",
+      "result": "PASS"
+    },
+    {
+      "name": "Edit 5 → 3 reverses old OUT and applies one new OUT",
+      "result": "PASS"
+    },
+    {
+      "name": "Mistri stable ID, duplicate names, boundaries and 5 → 3 reward without duplication",
+      "result": "PASS"
+    },
+    {
+      "name": "Return/cancel reward recalculation preserves paid reward history",
+      "result": "PASS"
+    },
+    {
+      "name": "Good return, multiple partial returns, repeated-row over-return and history protection",
+      "result": "PASS"
+    },
+    {
+      "name": "Partial/full payment, default overpayment rejection, bank/mobile ledger exactly once and no cash/revenue duplication",
+      "result": "PASS"
+    },
+    {
+      "name": "Concurrent duplicate create is idempotent; invoice numbering unique",
+      "result": "PASS"
+    },
+    {
+      "name": "Malformed numeric input, discounts, invalid product and insufficient stock rejected atomically",
+      "result": "PASS"
+    },
+    {
+      "name": "Backend view/create/edit/delete/print permissions and buy-rate redaction",
+      "result": "PASS"
+    },
+    {
+      "name": "Backend invoice-number search and non-overlapping pagination",
+      "result": "PASS"
+    },
+    {
+      "name": "Return transaction-date report/dashboard reconciliation across Dhaka days",
+      "result": "PASS"
+    },
+    {
+      "name": "Invoice DB/API/UI reconciliation and real-number barcode/A4 print",
+      "result": "PASS"
+    },
+    {
+      "name": "Real UI customer switching, stock selection, preview and saved backend totals",
+      "result": "PASS"
+    },
+    {
+      "name": "Invoice list and create responsive at eight sizes; no browser exceptions",
+      "result": "PASS"
+    },
+    {
+      "name": "Unpaid delete preserves audit snapshot; no historical production invoices deleted",
+      "result": "PASS"
+    }
+  ],
+  "table": [
+    {
+      "metric": "Invoice Amount",
+      "mongoDB": 900,
+      "api": 900,
+      "ui": 900,
+      "result": "PASS"
+    },
+    {
+      "metric": "Paid",
+      "mongoDB": 500,
+      "api": 500,
+      "ui": 500,
+      "result": "PASS"
+    },
+    {
+      "metric": "Due",
+      "mongoDB": 1400,
+      "api": 1400,
+      "ui": 1400,
+      "result": "PASS"
+    },
+    {
+      "metric": "Customer Balance",
+      "mongoDB": 1400,
+      "api": 1400,
+      "ui": 1400,
+      "result": "PASS"
+    },
+    {
+      "metric": "Gross Sales",
+      "mongoDB": 19800,
+      "api": 19800,
+      "ui": 19800,
+      "salesReport": 19800,
+      "result": "PASS"
+    },
+    {
+      "metric": "Net Sales",
+      "mongoDB": 18300,
+      "api": 18300,
+      "ui": 18300,
+      "salesReport": 18300,
+      "result": "PASS"
+    },
+    {
+      "metric": "Stock Quantity",
+      "mongoDB": 89,
+      "api": 89,
+      "ui": 89,
+      "result": "PASS"
+    },
+    {
+      "metric": "Mistri Reward",
+      "mongoDB": 30,
+      "api": 30,
+      "ui": 30,
+      "result": "PASS"
+    }
+  ],
+  "sizes": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "scroll": 1920
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scroll": 1440
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "scroll": 1366
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scroll": 1024
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scroll": 768
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scroll": 430
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 390
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "scroll": 360
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,61 @@
+/* Presentation only for the existing 13-column invoice template shown in the reference.
+   The active controller and all form selectors, handlers and permissions remain unchanged. */
+body[data-page="invoices"].invoice-create-mode:has(#invoiceForm) .page-content.invoice-create-page-content{padding:7px 8px 8px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm{color:#172b45}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-topbar,
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-card-section,
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-bottom-actions{background:#fff!important;border:1px solid #dce4ee!important;border-radius:11px!important;box-shadow:0 3px 10px rgba(24,45,72,.025)!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-topbar{padding:7px 10px!important;min-height:54px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-label{color:#2563eb!important;font-weight:700!important;font-size:10px!important;letter-spacing:.025em;line-height:1.2!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-topbar h2{font-size:19px!important;line-height:1.15!important;font-weight:750!important;letter-spacing:-.3px}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-topbar p{font-size:11px!important;line-height:1.35!important;color:#64748b!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-full-grid{gap:12px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-customer-section{padding:8px 10px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-card-section h4{color:#172b45!important;font-weight:650!important;line-height:1.3!important;font-size:14px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-items-section h4{font-size:16px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .form-label{font-size:10px!important;font-weight:600!important;line-height:1.3!important;margin-bottom:3px!important;color:#40536b!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .form-control{border:1px solid #cdd8e7!important;background-color:#fff!important;color:#24364d!important;border-radius:9px!important;font-size:12px!important;box-shadow:none!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-customer-section .form-control,
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-payment-wide-section .form-control{height:30px!important;min-height:30px!important;padding:4px 8px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .form-control:focus{border-color:#7298e6!important;box-shadow:0 0 0 2px rgba(37,99,235,.12)!important;outline:0}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .form-control[readonly],
+body[data-page="invoices"].invoice-create-mode #invoiceForm .form-control:disabled{background-color:#f5f7fa!important;color:#617287!important;opacity:1}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .status-badge{font-size:11px!important;line-height:1.2!important;border-radius:20px!important;padding:3px 9px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-customer-section small,
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-section-hint{font-size:10px!important;line-height:1.45!important;color:#68798e!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-items-section{padding:8px 10px!important;border-color:#c5d8f3!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-wide-table-wrap{border-color:#d8e2ef!important;border-radius:10px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table thead th{background:#f7f9fc!important;color:#3f536d!important;font-size:9px!important;font-weight:650!important;line-height:1.25!important;border-bottom:1px solid #dce5f1!important;padding:7px 5px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table td{padding:7px 5px!important;vertical-align:middle!important;border-bottom:1px solid #edf1f6!important;line-height:1.35!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table tbody tr:hover td{background-color:#fafcff!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table .form-control{height:34px!important;min-height:34px!important;padding:5px 7px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table .invoice-product-search-input{font-weight:600!important;height:36px!important;min-height:36px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table .invoice-qty-input{text-align:center!important;font-weight:600!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table .invoice-price-input{text-align:right!important;font-weight:600!important;font-variant-numeric:tabular-nums}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .item-buy-rate-cell,
+body[data-page="invoices"].invoice-create-mode #invoiceForm .item-total{text-align:right!important;font-weight:700!important;font-variant-numeric:tabular-nums}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table .btn-sm{min-width:32px!important;min-height:32px!important;border-radius:8px!important;padding:4px 7px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-items-section>small{font-size:10.5px!important;line-height:1.4!important;color:#60738b!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-total-live-box .total-row{min-height:44px!important;padding:6px 8px!important;border:1px solid #dfe7f1!important;border-radius:9px!important;background:#f8fafc!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-total-live-box .total-row span{font-size:8px!important;line-height:1.3!important;color:#64748b!important;font-weight:600!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-total-live-box .total-row strong{font-size:13px!important;line-height:1.4!important;color:#1e334d!important;font-weight:700!important;font-variant-numeric:tabular-nums}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .due-indicator{min-height:36px!important;border-radius:9px!important;align-items:center!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-bottom-actions{padding:6px 10px!important;gap:7px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .btn{font-size:12px!important;font-weight:600!important;border-radius:9px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-bottom-actions .btn,
+body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-topbar .btn{min-height:40px!important;padding:8px 11px!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm #saveInvoiceBtn{background:#2563eb!important;border-color:#2563eb!important;color:#fff!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm #savePrintInvoiceBtn{background:#0f172a!important;border-color:#0f172a!important;color:#fff!important}
+body[data-page="invoices"].invoice-create-mode #invoiceForm .btn:focus-visible{outline:2px solid #7298e6!important;outline-offset:2px}
+@media(max-width:1100px){
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-wide-table-wrap{overflow-x:auto!important;overscroll-behavior-x:contain}
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-items-section{min-height:400px!important}
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-items-table{min-width:1200px!important}
+}
+@media(max-width:600px){
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-create-topbar{flex-wrap:wrap!important;gap:8px!important}
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-customer-section .row{--bs-gutter-y:.5rem!important}
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-payment-grid{grid-template-columns:1fr!important;gap:10px!important}
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-total-live-box{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ body[data-page="invoices"].invoice-create-mode #invoiceForm .invoice-bottom-actions{flex-wrap:wrap!important}
+}

@@ -1,0 +1,19 @@
+{
+  "changedExistingRuntimeFiles": [
+    "frontend/mistris.html",
+    "frontend/js/app.js"
+  ],
+  "newRuntimeFiles": [
+    "frontend/css/mistri-directory-cards.css",
+    "frontend/js/mistri-directory-cards.js"
+  ],
+  "onlyRenderMistrisChangedInApp": true,
+  "allBackendModelsRoutesUtilitiesUnchanged": true,
+  "otherFrontendSourcesUnchanged": true,
+  "finalRuntimeHashes": {
+    "frontend/mistris.html": "7f20367858ea43ecfee0de66eaeb9401c9cc5b72cfec64862fa3e122f05ba1bd",
+    "frontend/js/app.js": "4eaee1406cee12dc8aa9713af72f871080a8deadd8e144fb824ed0599214ae3c",
+    "frontend/css/mistri-directory-cards.css": "292eb19b52d11f9e4a3bdba67fad49059a1ad7c09414269f98b2e6175cfac45c",
+    "frontend/js/mistri-directory-cards.js": "dfc0b8df8a86affb1fef20e1b941c049b23f764a3a86cc943bf6a922dad663e6"
+  }
+}

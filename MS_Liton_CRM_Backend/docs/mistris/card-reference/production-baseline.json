@@ -1,0 +1,130 @@
+{
+  "attendances": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "bankaccounts": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "banktransactions": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "customers": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "employees": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "events": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "expenses": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "invoicecounters": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "invoiceoperations": {
+    "count": 1,
+    "sha256": "54fc77fb045ba61ef766c51cef33195be7e9d0c050405a6ad3ed135276904bee"
+  },
+  "invoicepayments": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "invoices": {
+    "count": 1,
+    "sha256": "15ad621dd20400d0eb31598035dd62bd94ec4e3c53c39199441f9e9c9614e99b"
+  },
+  "leaves": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "loanoperations": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "loanpayments": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "loans": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "mistris": {
+    "count": 1,
+    "sha256": "9da59d8b0992131a06f88c12bcee59323b83832068b97588871e2605d79f509a"
+  },
+  "mobileaccounts": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "mobiletransactions": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "payrolls": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "products": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "purchases": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "rewardcompanies": {
+    "count": 1,
+    "sha256": "bebaf1674e60ec5dd15b4c3c59ab926965cc7beb095bf213cbe9f70162f75088"
+  },
+  "rewardtokens": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "rewardtokentransactions": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "roles": {
+    "count": 6,
+    "sha256": "fdaa83865337f1ca33c9da4af233d708521388dd34d5a06d396379104f1db089"
+  },
+  "salesreturns": {
+    "count": 1,
+    "sha256": "08b085f12d5803ab4f5d9233b5459334ef89f04180d77dcb0c3d0525d5fac832"
+  },
+  "stockadjustments": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "stockcategories": {
+    "count": 15,
+    "sha256": "0d11b424c0eec1a31c2ef5f396c93e5b126ae69ecc01f473321b6b0b514a2795"
+  },
+  "stockmovements": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "stocksizes": {
+    "count": 10,
+    "sha256": "3f3826142904239e81d8351a0563b26c63b0c720ae9336ea6e846c5abe9e9371"
+  },
+  "suppliers": {
+    "count": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "users": {
+    "count": 2,
+    "sha256": "ae026a99e13b597b02dcff2712179e62c634731b203d506e94fccb174840b829"
+  }
+}

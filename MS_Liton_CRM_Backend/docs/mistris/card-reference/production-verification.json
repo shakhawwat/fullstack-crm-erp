@@ -1,0 +1,48 @@
+{
+  "productionBusinessDocumentsUnchanged": true,
+  "readOnlyChecksChangedNoCollections": true,
+  "startupUpdatedCollections": [
+    "roles",
+    "users"
+  ],
+  "existingStartupSeedingUnchanged": true,
+  "readOnly": true,
+  "sizes": [
+    {
+      "width": 1920,
+      "columns": 3,
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "columns": 3,
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "columns": 3,
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "columns": 2,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "columns": 2,
+      "result": "PASS"
+    },
+    {
+      "width": 430,
+      "columns": 1,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "columns": 1,
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

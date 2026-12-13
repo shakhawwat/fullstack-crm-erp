@@ -1,0 +1,687 @@
+/* ==========================================================================
+   MS LITON TRADERS CRM — ENTERPRISE MINIMALISM NAVIGATION SYSTEM
+   Sidebar, Topbar, and Mobile Navigation Shell
+   ========================================================================== */
+
+:root {
+  --nav-sidebar-width: 256px;
+  --nav-sidebar-mini: 68px;
+  --nav-topbar-height: 58px;
+}
+
+/* ==========================================================================
+   APP SHELL LAYOUT
+   ========================================================================== */
+
+.app-shell {
+  display: block !important;
+  min-height: 100vh !important;
+  background-color: var(--bg-page) !important;
+}
+
+/* ==========================================================================
+   SIDEBAR COMPONENT (Enterprise Minimalism)
+   ========================================================================== */
+
+.sidebar,
+body[data-page="dashboard"] .sidebar {
+  position: fixed !important;
+  inset: 0 auto 0 0 !important;
+  width: var(--nav-sidebar-width) !important;
+  max-width: var(--nav-sidebar-width) !important;
+  padding: 12px 10px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  background: var(--bg-surface) !important;
+  border-right: 1px solid var(--border-default) !important;
+  box-shadow: none !important;
+  z-index: 1040 !important;
+  overflow: hidden !important;
+  transition: width 160ms ease, transform 160ms ease, padding 160ms ease !important;
+}
+
+/* Brand Box */
+.brand-box,
+body[data-page="dashboard"] .brand-box {
+  min-height: 52px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 8px 10px !important;
+  margin: 0 0 4px !important;
+  border: 1px solid var(--border-default) !important;
+  border-radius: var(--radius-md) !important;
+  background: var(--bg-soft) !important;
+  box-shadow: none !important;
+  flex: 0 0 auto !important;
+}
+
+.brand-box img {
+  width: 34px !important;
+  height: 34px !important;
+  border-radius: var(--radius-sm) !important;
+  object-fit: cover !important;
+  border: 1px solid var(--border-default) !important;
+  box-shadow: none !important;
+  flex: 0 0 auto !important;
+}
+
+.brand-box h2 {
+  margin: 0 !important;
+  color: var(--text-primary) !important;
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em !important;
+  line-height: 1.2 !important;
+}
+
+.brand-box p {
+  margin: 1px 0 0 !important;
+  color: var(--text-secondary) !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  line-height: 1 !important;
+}
+
+/* Sidebar Mode Toggle (Compact Collapse Control) */
+.sidebar-toggle-btn,
+body[data-page="dashboard"] .sidebar-toggle-btn {
+  width: 28px !important;
+  height: 28px !important;
+  min-height: 28px !important;
+  display: grid !important;
+  place-items: center !important;
+  margin: 0 0 4px auto !important;
+  padding: 0 !important;
+  border-radius: var(--radius-sm) !important;
+  color: var(--text-secondary) !important;
+  background: var(--bg-soft) !important;
+  border: 1px solid var(--border-default) !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  transition: var(--transition-fast) !important;
+}
+
+.sidebar-toggle-btn:hover {
+  background: var(--bg-hover) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-strong) !important;
+}
+
+/* Sidebar Restore Floating Button */
+.sidebar-restore-btn {
+  position: fixed !important;
+  left: 12px !important;
+  top: 11px !important;
+  width: 36px !important;
+  height: 36px !important;
+  border: 1px solid var(--border-default) !important;
+  border-radius: var(--radius-md) !important;
+  color: var(--text-primary) !important;
+  background: var(--bg-surface) !important;
+  box-shadow: var(--shadow-sm) !important;
+  z-index: 1050 !important;
+  display: none;
+  place-items: center;
+  cursor: pointer !important;
+  transition: var(--transition-fast) !important;
+}
+
+.sidebar-restore-btn:hover {
+  background: var(--bg-hover) !important;
+  border-color: var(--border-strong) !important;
+}
+
+/* Navigation Links List */
+.sidebar-nav,
+body[data-page="dashboard"] .sidebar-nav {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  padding: 4px 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  scrollbar-width: thin !important;
+}
+
+.sidebar-nav::-webkit-scrollbar {
+  width: 4px;
+}
+.sidebar-nav::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+/* Navigation Item Base */
+.sidebar-nav a,
+body[data-page="dashboard"] .sidebar-nav a {
+  position: relative !important;
+  min-height: 38px !important;
+  height: 38px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 0 10px !important;
+  border: 1px solid transparent !important;
+  border-left: 3px solid transparent !important;
+  border-radius: var(--radius-md) !important;
+  color: var(--text-secondary) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  white-space: nowrap !important;
+  text-decoration: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease !important;
+}
+
+.sidebar-nav a::before,
+body[data-page="dashboard"] .sidebar-nav a::before {
+  display: none !important;
+}
+
+.sidebar-nav a i,
+body[data-page="dashboard"] .sidebar-nav a i {
+  width: 18px !important;
+  min-width: 18px !important;
+  text-align: center !important;
+  font-size: 16px !important;
+  color: var(--text-secondary) !important;
+  transition: color 160ms ease !important;
+  flex-shrink: 0 !important;
+}
+
+/* Navigation Item Hover */
+.sidebar-nav a:hover,
+body[data-page="dashboard"] .sidebar-nav a:hover {
+  color: var(--text-primary) !important;
+  background: var(--bg-hover) !important;
+  border-color: transparent !important;
+  border-left-color: var(--border-strong) !important;
+  transform: none !important;
+}
+
+.sidebar-nav a:hover i,
+body[data-page="dashboard"] .sidebar-nav a:hover i {
+  color: var(--text-primary) !important;
+}
+
+/* Navigation Item Active (Strict: 3px left primary accent, soft tint background, primary-colored icon, primary text) */
+.sidebar-nav a.active,
+body[data-page="dashboard"] .sidebar-nav a.active {
+  color: var(--primary) !important;
+  background: var(--primary-soft) !important;
+  border-color: transparent !important;
+  border-left: 3px solid var(--primary) !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.sidebar-nav a.active i,
+body[data-page="dashboard"] .sidebar-nav a.active i {
+  color: var(--primary) !important;
+}
+
+/* Logout Button at Bottom */
+.logout-sidebar {
+  min-height: 38px !important;
+  height: 38px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding: 0 12px !important;
+  border-radius: var(--radius-md) !important;
+  color: var(--danger) !important;
+  background: var(--danger-soft) !important;
+  border: 1px solid rgba(220, 38, 38, 0.15) !important;
+  box-shadow: none !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  flex: 0 0 auto !important;
+  cursor: pointer !important;
+  transition: var(--transition-fast) !important;
+}
+
+.logout-sidebar:hover {
+  color: #B91C1C !important;
+  background: #FEE2E2 !important;
+  border-color: rgba(220, 38, 38, 0.25) !important;
+}
+
+/* ==========================================================================
+   CONTENT AREA
+   ========================================================================== */
+
+.content-area {
+  margin-left: var(--nav-sidebar-width) !important;
+  width: calc(100% - var(--nav-sidebar-width)) !important;
+  min-width: 0 !important;
+  min-height: 100vh !important;
+  background: var(--bg-page) !important;
+  transition: margin-left 160ms ease, width 160ms ease !important;
+}
+
+/* ==========================================================================
+   MINI SIDEBAR MODE
+   ========================================================================== */
+
+.app-shell.sidebar-mini .sidebar {
+  width: var(--nav-sidebar-mini) !important;
+  max-width: var(--nav-sidebar-mini) !important;
+  padding: 12px 8px !important;
+}
+
+.app-shell.sidebar-mini .content-area {
+  margin-left: var(--nav-sidebar-mini) !important;
+  width: calc(100% - var(--nav-sidebar-mini)) !important;
+}
+
+.app-shell.sidebar-mini .brand-box {
+  justify-content: center !important;
+  padding: 8px 4px !important;
+}
+
+.app-shell.sidebar-mini .brand-box img {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.app-shell.sidebar-mini .brand-box > div,
+.app-shell.sidebar-mini .sidebar-nav span,
+.app-shell.sidebar-mini .logout-sidebar {
+  display: none !important;
+}
+
+.app-shell.sidebar-mini .sidebar-nav a {
+  justify-content: center !important;
+  padding: 0 !important;
+  border-left-width: 1px !important;
+}
+
+.app-shell.sidebar-mini .sidebar-nav a.active {
+  border-left-width: 3px !important;
+}
+
+.app-shell.sidebar-mini .sidebar-nav a i {
+  margin: 0 !important;
+  font-size: 18px !important;
+}
+
+/* ==========================================================================
+   HIDDEN SIDEBAR MODE
+   ========================================================================== */
+
+.app-shell.sidebar-hidden .sidebar {
+  transform: translateX(-110%) !important;
+  width: 0 !important;
+  max-width: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+.app-shell.sidebar-hidden .content-area {
+  margin-left: 0 !important;
+  width: 100% !important;
+}
+
+/* ==========================================================================
+   TOPBAR COMPONENT (Enterprise Minimalism)
+   ========================================================================== */
+
+.topbar {
+  width: 100% !important;
+  height: var(--nav-topbar-height) !important;
+  min-height: var(--nav-topbar-height) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 14px !important;
+  padding: 0 24px !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1030 !important;
+  color: var(--text-primary) !important;
+  background: var(--bg-surface) !important;
+  border-bottom: 1px solid var(--border-default) !important;
+  box-shadow: var(--shadow-sm) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.topbar h1 {
+  margin: 0 !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  color: var(--text-primary) !important;
+  letter-spacing: -0.01em !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+}
+
+.topbar p {
+  margin: 1px 0 0 !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  color: var(--text-secondary) !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+}
+
+/* Dashboard Topbar Left cluster */
+.dashboard-header-left {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  min-width: 0 !important;
+}
+
+.dashboard-topbar-eyebrow {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary);
+  margin-bottom: 1px;
+}
+
+.dashboard-topbar-datebox {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-soft);
+  border: 1px solid var(--border-default);
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+/* Topbar Actions Area */
+.topbar-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Topbar Global Search */
+.dashboard-global-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.dashboard-global-search i {
+  position: absolute;
+  left: 11px;
+  color: var(--text-muted);
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.dashboard-global-search input {
+  height: 36px;
+  padding: 0 12px 0 32px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-soft);
+  font-size: 13px;
+  color: var(--text-primary);
+  width: 210px;
+  transition: var(--transition-fast);
+}
+
+.dashboard-global-search input:focus {
+  outline: none;
+  background: var(--bg-surface);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(91, 79, 232, 0.12);
+  width: 240px;
+}
+
+/* Action Icons (Bell, Gear, etc.) */
+.circle-icon {
+  width: 36px !important;
+  height: 36px !important;
+  min-height: 36px !important;
+  border-radius: var(--radius-md) !important;
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-default) !important;
+  color: var(--text-secondary) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: var(--transition-fast) !important;
+  position: relative !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.circle-icon:hover {
+  background: var(--bg-hover) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-strong) !important;
+}
+
+/* Profile / User Chip */
+.user-chip {
+  height: 36px !important;
+  min-height: 36px !important;
+  padding: 0 12px !important;
+  border-radius: var(--radius-md) !important;
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-default) !important;
+  color: var(--text-primary) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  box-shadow: none !important;
+  transition: var(--transition-fast) !important;
+  white-space: nowrap !important;
+}
+
+.user-chip:hover {
+  background: var(--bg-hover) !important;
+  border-color: var(--border-strong) !important;
+}
+
+.user-chip i {
+  color: var(--primary) !important;
+  font-size: 16px !important;
+}
+
+/* Quick Add Button */
+.dashboard-quickadd-btn {
+  height: 36px !important;
+  border-radius: var(--radius-md) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  padding: 0 12px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #FFFFFF !important;
+}
+
+.dashboard-quickadd-btn:hover {
+  background-color: var(--primary-hover) !important;
+  border-color: var(--primary-hover) !important;
+}
+
+/* Mobile Sidebar Open Trigger */
+.mobile-sidebar-open {
+  display: none !important;
+}
+
+.sidebar-mobile-overlay {
+  display: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (Desktop, Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+/* Laptop tier (992px - 1199.98px) */
+@media (max-width: 1199.98px) {
+  .dashboard-global-search input {
+    width: 170px;
+  }
+  .dashboard-global-search input:focus {
+    width: 200px;
+  }
+}
+
+/* Tablet Portrait (768px - 991.98px) */
+@media (max-width: 991.98px) {
+  .topbar {
+    padding: 0 16px !important;
+  }
+  .dashboard-topbar-datebox {
+    display: none !important;
+  }
+  .dashboard-global-search input {
+    width: 150px;
+  }
+  .dashboard-global-search input:focus {
+    width: 180px;
+  }
+}
+
+/* Mobile Screens (< 768px) */
+@media (max-width: 767.98px) {
+  .app-shell {
+    display: block !important;
+  }
+
+  .content-area,
+  .app-shell.sidebar-mini .content-area,
+  .app-shell.sidebar-hidden .content-area {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+
+  .sidebar,
+  .app-shell.sidebar-mini .sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 256px !important;
+    max-width: 256px !important;
+    padding: 14px 12px !important;
+    transform: translateX(-110%) !important;
+    z-index: 1050 !important;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  /* Drawer Open Behavior */
+  body.sidebar-drawer-open .sidebar,
+  .app-shell:not(.sidebar-hidden) .sidebar {
+    transform: translateX(0) !important;
+  }
+
+  body.sidebar-drawer-open {
+    overflow: hidden !important;
+  }
+
+  .sidebar-drawer-open .sidebar-mobile-overlay {
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    background: rgba(24, 24, 27, 0.4) !important;
+    z-index: 1045 !important;
+    backdrop-filter: none !important;
+  }
+
+  .mobile-sidebar-open {
+    display: inline-flex !important;
+  }
+
+  .topbar {
+    height: 56px !important;
+    min-height: 56px !important;
+    padding: 0 14px !important;
+    gap: 10px !important;
+  }
+
+  .dashboard-header-left {
+    gap: 8px !important;
+  }
+
+  .topbar h1 {
+    font-size: 15px !important;
+  }
+  .topbar p {
+    display: none !important;
+  }
+
+  .dashboard-global-search {
+    display: none !important;
+  }
+
+  .user-chip span {
+    display: none !important;
+  }
+  .user-chip {
+    width: 36px !important;
+    padding: 0 !important;
+    justify-content: center !important;
+  }
+
+  .dashboard-quickadd-btn span {
+    display: none !important;
+  }
+}
+
+/* Small mobile (< 430px) */
+@media (max-width: 430px) {
+  .topbar {
+    padding: 0 10px !important;
+    gap: 6px !important;
+  }
+  .topbar-actions {
+    gap: 5px !important;
+  }
+  .circle-icon, .user-chip, .dashboard-quickadd-btn {
+    width: 34px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+  }
+}
+
+/* ==========================================================================
+   PRINT STYLES
+   ========================================================================== */
+
+@media print {
+  .sidebar,
+  .topbar,
+  .sidebar-restore-btn,
+  .sidebar-mobile-overlay {
+    display: none !important;
+  }
+
+  .content-area,
+  .app-shell.sidebar-mini .content-area,
+  .app-shell.sidebar-hidden .content-area {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+}

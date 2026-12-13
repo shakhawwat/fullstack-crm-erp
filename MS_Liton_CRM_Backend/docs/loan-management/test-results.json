@@ -1,0 +1,183 @@
+{
+  "runAt": "2026-10-10T14:10:23.626Z",
+  "results": [
+    {
+      "name": "Authentication required",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Real login with isolated user and existing auth flow",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Granular backend authorization",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Backend rejects zero, negative, nonfinite and sub-paisa principal",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Weekly, quarterly and custom installment schedules",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Fixed and percentage interest",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Create idempotency and mismatched-key protection",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Historical financial edits/cancellation blocked after repayment",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "GIVEN: 100,000 + 10% → 20,000 + 90,000 → Paid",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "TAKEN: 200,000 interest-free → 50,000 paid → 150,000 payable",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Installments, remainder, chronological allocation",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Overdue status and overpayment rejection",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Concurrent overpayment prevented atomically",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Bank: both directions, exact-once repayments, cancellation reversal and ledger immutability",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Mobile Banking: both directions, exact-once repayments, cancellation reversal and ledger immutability",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Principal edit before repayment uses explicit reversal and replacement",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "MongoDB search, filters and pagination",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Loan report API, totals, type filter and pagination",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Cash movement report keeps loan kinds distinguishable",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Browser: create, edit, repayment, controlled cancellation and print",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Browser: real MongoDB → API → rendered page reconciliation, forms, details, responsive navigation and report",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Regression: 17 existing module API reads",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Historical CRM data unchanged: 17 collection hashes match",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Only isolated test records removed; no historical records deleted",
+      "result": "PASS",
+      "detail": ""
+    }
+  ],
+  "reconciliation": [
+    {
+      "metric": "Principal",
+      "MongoDB": 100000,
+      "API": 100000,
+      "Frontend": 100000,
+      "result": "PASS"
+    },
+    {
+      "metric": "Interest",
+      "MongoDB": 10000,
+      "API": 10000,
+      "Frontend": 10000,
+      "result": "PASS"
+    },
+    {
+      "metric": "Total Payable",
+      "MongoDB": 110000,
+      "API": 110000,
+      "Frontend": 110000,
+      "result": "PASS"
+    },
+    {
+      "metric": "Paid",
+      "MongoDB": 20000,
+      "API": 20000,
+      "Frontend": 20000,
+      "result": "PASS"
+    },
+    {
+      "metric": "Outstanding",
+      "MongoDB": 90000,
+      "API": 90000,
+      "Frontend": 90000,
+      "result": "PASS"
+    },
+    {
+      "metric": "Loan Given Total",
+      "MongoDB": 220000,
+      "API": 220000,
+      "Frontend": 220000,
+      "result": "PASS"
+    },
+    {
+      "metric": "Loan Taken Total",
+      "MongoDB": 261500,
+      "API": 261500,
+      "Frontend": 261500,
+      "result": "PASS"
+    },
+    {
+      "metric": "Overdue",
+      "MongoDB": 1,
+      "API": 1,
+      "Frontend": 1,
+      "result": "PASS"
+    }
+  ]
+}

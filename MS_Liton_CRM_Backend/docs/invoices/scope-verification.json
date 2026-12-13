@@ -1,0 +1,17 @@
+{
+  "verifiedAt": "2026-10-10T15:48:12.582Z",
+  "changedExistingFiles": [
+    "frontend/dashboard.html",
+    "frontend/invoices.html",
+    "frontend/js/app.js",
+    "routes/invoiceRoutes.js",
+    "routes/reportRoutes.js",
+    "routes/salesReturnRoutes.js",
+    "models/invoice.js",
+    "utils/dashboardData.js",
+    "utils/mistriRewards.js"
+  ],
+  "unexpectedChanges": [],
+  "packageManifestAndLockUnchanged": true,
+  "unrelatedSourceFilesUnchanged": true
+}

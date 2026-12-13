@@ -1,0 +1,13 @@
+const express=require('express'),router=express.Router(),asyncHandler=require('../utils/asyncHandler'),{requirePermission}=require('../middleware/auth'),service=require('../utils/rewardTokenCounts'),Movement=require('../models/rewardTokenCountMovement'),{validateObjectIdParam}=require('../utils/api');
+const allowed=p=>requirePermission('reward_tokens.'+p);
+router.get('/health',allowed('view'),(req,res)=>res.json({success:true,module:'reward-token-companies',status:'ok'}));
+router.get('/summary',allowed('view'),asyncHandler(async(req,res)=>{const rows=await service.list();res.json({success:true,data:{totalCompanies:rows.length,totalTokens:rows.reduce((s,c)=>s+c.tokenCount,0)}})}));
+router.get('/',allowed('view'),asyncHandler(async(req,res)=>res.json({success:true,data:await service.list(String(req.query.search||'').trim())})));
+router.get('/:id/history',allowed('view'),validateObjectIdParam(),asyncHandler(async(req,res)=>{const rows=await Movement.find({company:req.params.id}).select('type quantity previousCount newCount note createdBy createdAt').sort({createdAt:-1,_id:-1}).limit(100).lean();res.json({success:true,data:rows})}));
+router.get('/:id',allowed('view'),validateObjectIdParam(),asyncHandler(async(req,res)=>{const rows=await service.list();const c=rows.find(c=>String(c._id)===req.params.id);if(!c)return res.status(404).json({success:false,error:'Company not found.'});res.json({success:true,data:c})}));
+router.post('/',allowed('manage_companies'),asyncHandler(async(req,res)=>res.status(201).json({success:true,data:await service.create(req)})));
+router.post('/:id/add',allowed('create'),validateObjectIdParam(),asyncHandler(async(req,res)=>res.json({success:true,data:await service.adjust(req,'ADD')})));
+router.post('/:id/remove',allowed('edit'),validateObjectIdParam(),asyncHandler(async(req,res)=>res.json({success:true,data:await service.adjust(req,'REMOVE')})));
+router.put('/:id',allowed('manage_companies'),validateObjectIdParam(),asyncHandler(async(req,res)=>res.json({success:true,data:await service.edit(req)})));
+router.delete('/:id',allowed('delete'),validateObjectIdParam(),asyncHandler(async(req,res)=>res.json({success:true,data:await service.edit(req,true),message:'Company archived; history preserved.'})));
+module.exports=router;

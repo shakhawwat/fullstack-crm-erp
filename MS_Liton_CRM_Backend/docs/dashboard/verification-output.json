@@ -1,0 +1,244 @@
+{
+  "table": [
+    {
+      "metric": "grossSales",
+      "mongoDB": 2500,
+      "api": 2500,
+      "dashboard": 2500,
+      "result": "PASS"
+    },
+    {
+      "metric": "salesReturns",
+      "mongoDB": 500,
+      "api": 500,
+      "dashboard": 500,
+      "result": "PASS"
+    },
+    {
+      "metric": "netSales",
+      "mongoDB": 2000,
+      "api": 2000,
+      "dashboard": 2000,
+      "result": "PASS"
+    },
+    {
+      "metric": "purchases",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "expenses",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "grossProfit",
+      "mongoDB": 2000,
+      "api": 2000,
+      "dashboard": 2000,
+      "result": "PASS"
+    },
+    {
+      "metric": "netProfit",
+      "mongoDB": 2000,
+      "api": 2000,
+      "dashboard": 2000,
+      "result": "PASS"
+    },
+    {
+      "metric": "customerDue",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "supplierDue",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "cashIn",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "cashOut",
+      "mongoDB": 500,
+      "api": 500,
+      "dashboard": 500,
+      "result": "PASS"
+    },
+    {
+      "metric": "bankBalance",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "mobileBalance",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "outstandingReceivable",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "outstandingPayable",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "lowStock",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "outOfStock",
+      "mongoDB": 0,
+      "api": 0,
+      "dashboard": 0,
+      "result": "PASS"
+    },
+    {
+      "metric": "mistriDue",
+      "mongoDB": 20,
+      "api": 20,
+      "dashboard": 20,
+      "result": "PASS"
+    }
+  ],
+  "viewportChecks": [
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "columns": 6,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 1080
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "columns": 3,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 900
+    },
+    {
+      "width": 1366,
+      "scroll": 1366,
+      "columns": 3,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 768
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "columns": 3,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 768
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "columns": 2,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 1024
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "columns": 1,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 932
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "columns": 1,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 844
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "columns": 1,
+      "clipped": false,
+      "title": "Dashboard",
+      "height": 800
+    }
+  ],
+  "chartCount": 2,
+  "regression": [
+    {
+      "path": "/invoices?limit=1&page=1",
+      "status": 200
+    },
+    {
+      "path": "/sales-returns?limit=1&page=1",
+      "status": 200
+    },
+    {
+      "path": "/purchases?limit=1&page=1",
+      "status": 200
+    },
+    {
+      "path": "/stock/summary",
+      "status": 200
+    },
+    {
+      "path": "/banks/summary",
+      "status": 200
+    },
+    {
+      "path": "/mobile-banking/summary",
+      "status": 200
+    },
+    {
+      "path": "/loans/summary",
+      "status": 200
+    },
+    {
+      "path": "/mistris/summary",
+      "status": 200
+    },
+    {
+      "path": "/reward-tokens/summary",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "businessRecordsUnchanged": true,
+  "additionalChecks": [
+    "401 without authentication",
+    "400 invalid dates",
+    "All implemented date ranges reconciled against actual document dates",
+    "CDN failure displays real data table",
+    "Restricted payload exposes no metrics in UI"
+  ]
+}

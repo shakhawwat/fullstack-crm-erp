@@ -1,0 +1,28 @@
+{
+  "changedExistingFiles": [
+    "frontend/reward-tokens.html",
+    "frontend/js/reward-tokens.js",
+    "routes/rewardCompanyRoutes.js",
+    "models/rewardCompany.js",
+    "index.js"
+  ],
+  "newRuntimeFiles": [
+    "models/rewardTokenCountMovement.js",
+    "utils/rewardTokenCounts.js",
+    "frontend/css/reward-token-counts.css"
+  ],
+  "legacyTokenModelsAndRoutesUnchanged": true,
+  "mistriAndInvoiceSourcesUnchanged": true,
+  "otherFrontendModulesUnchanged": true,
+  "onlyCompanyRouterMountsChangedInIndex": true,
+  "finalRuntimeHashes": {
+    "frontend/reward-tokens.html": "ea5d88cd51c67e2e15191cecca8e4331ab8c9e9a05005478bae086abcdaac3b4",
+    "frontend/js/reward-tokens.js": "59d1286c701929fc4457fc8dce857c48ad953a65c550844930b86ebefb3faa63",
+    "routes/rewardCompanyRoutes.js": "525b2b8151fe31278fdc6e62530a76bad75b2394a02cd19b78d3a510d76854cc",
+    "models/rewardCompany.js": "0ffe81732732c34102837f2a1577f72ccc4278ff30144cfb9e29764c7478b522",
+    "index.js": "a12091368fae44b550545dc96daafaac938b7cef7d005794d82df12ce78bb7ef",
+    "models/rewardTokenCountMovement.js": "5b527f7ec4cfe9f8b74ef5739f0d9888e4ac9ba867365ff6b0f628b6c54a2531",
+    "utils/rewardTokenCounts.js": "6aba5f097c420bc1c02137f6202fee345fc4dd1365c72cdc86a620c509d0754a",
+    "frontend/css/reward-token-counts.css": "1514759a48fbb2d0cc5544090db7bb76068f741ab15b201539bfd1415c5e994b"
+  }
+}

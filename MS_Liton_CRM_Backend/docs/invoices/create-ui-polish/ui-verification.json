@@ -1,0 +1,282 @@
+{
+  "verifiedAt": "2026-10-10T16:17:03.337Z",
+  "fieldsAndButtonsIdentical": true,
+  "noJavaScriptErrors": true,
+  "noProductionWrites": true,
+  "addRemoveManualInputsAndCancel": true,
+  "previewUnchanged": {
+    "Subtotal": "1000",
+    "Discount": "100",
+    "Invoice Amount": "900",
+    "Previous Balance": "0",
+    "Total Payable": "900",
+    "Paid": "500",
+    "Due": "400"
+  },
+  "sizes": [
+    {
+      "width": 1920,
+      "page": 1920,
+      "card": 1542,
+      "itemScroll": 1542,
+      "saveVisible": true,
+      "height": 1080
+    },
+    {
+      "width": 1440,
+      "page": 1440,
+      "card": 1382,
+      "itemScroll": 1382,
+      "saveVisible": true,
+      "height": 900
+    },
+    {
+      "width": 1366,
+      "page": 1366,
+      "card": 1308,
+      "itemScroll": 1308,
+      "saveVisible": true,
+      "height": 768
+    },
+    {
+      "width": 1024,
+      "page": 1024,
+      "card": 978,
+      "itemScroll": 978,
+      "saveVisible": true,
+      "height": 768
+    },
+    {
+      "width": 768,
+      "page": 768,
+      "card": 722,
+      "itemScroll": 800,
+      "saveVisible": true,
+      "height": 1024
+    },
+    {
+      "width": 430,
+      "page": 430,
+      "card": 400,
+      "itemScroll": 792,
+      "saveVisible": true,
+      "height": 932
+    },
+    {
+      "width": 390,
+      "page": 390,
+      "card": 360,
+      "itemScroll": 792,
+      "saveVisible": true,
+      "height": 844
+    },
+    {
+      "width": 360,
+      "page": 360,
+      "card": 330,
+      "itemScroll": 792,
+      "saveVisible": true,
+      "height": 800
+    }
+  ],
+  "inventory": {
+    "fields": [
+      {
+        "name": "customerName",
+        "type": "search",
+        "id": "iv-customerName",
+        "readonly": false,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "id": "iv-phone",
+        "readonly": true,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "address",
+        "type": "text",
+        "id": "iv-address",
+        "readonly": true,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "previousDue",
+        "type": "number",
+        "id": "iv-previousDue",
+        "readonly": true,
+        "disabled": false,
+        "value": "0"
+      },
+      {
+        "name": "invoiceNumber",
+        "type": "text",
+        "id": "iv-invoiceNumber",
+        "readonly": true,
+        "disabled": false,
+        "value": "Assigned by server on save"
+      },
+      {
+        "name": "date",
+        "type": "date",
+        "id": "iv-date",
+        "readonly": false,
+        "disabled": false,
+        "value": "2026-10-10"
+      },
+      {
+        "name": "reference",
+        "type": "text",
+        "id": "iv-reference",
+        "readonly": false,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "mistriName",
+        "type": "search",
+        "id": "iv-mistriName",
+        "readonly": false,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "paymentOnly",
+        "type": "checkbox",
+        "id": "",
+        "readonly": false,
+        "disabled": false,
+        "value": "on"
+      },
+      {
+        "name": "",
+        "type": "text",
+        "id": "ivBarcode",
+        "readonly": false,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "",
+        "type": "text",
+        "id": "",
+        "readonly": false,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "",
+        "type": "text",
+        "id": "",
+        "readonly": false,
+        "disabled": false,
+        "value": "Piece"
+      },
+      {
+        "name": "",
+        "type": "number",
+        "id": "",
+        "readonly": false,
+        "disabled": false,
+        "value": "1"
+      },
+      {
+        "name": "",
+        "type": "number",
+        "id": "",
+        "readonly": false,
+        "disabled": false,
+        "value": "0"
+      },
+      {
+        "name": "discount",
+        "type": "number",
+        "id": "iv-discount",
+        "readonly": false,
+        "disabled": false,
+        "value": "0"
+      },
+      {
+        "name": "paid",
+        "type": "number",
+        "id": "iv-paid",
+        "readonly": false,
+        "disabled": false,
+        "value": "0"
+      },
+      {
+        "name": "paymentMethod",
+        "type": "select-one",
+        "id": "iv-paymentMethod",
+        "disabled": false,
+        "value": "Cash"
+      },
+      {
+        "name": "notes",
+        "type": "textarea",
+        "id": "iv-notes",
+        "readonly": false,
+        "disabled": false,
+        "value": ""
+      },
+      {
+        "name": "allowAdvance",
+        "type": "checkbox",
+        "id": "",
+        "readonly": false,
+        "disabled": false,
+        "value": "on"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Back",
+        "id": "",
+        "type": "button",
+        "aria": null
+      },
+      {
+        "text": "Add barcode product",
+        "id": "ivBarcodeAdd",
+        "type": "button",
+        "aria": null
+      },
+      {
+        "text": "×",
+        "id": "",
+        "type": "button",
+        "aria": "Remove item"
+      },
+      {
+        "text": "+ Add Item",
+        "id": "ivAddItem",
+        "type": "button",
+        "aria": null
+      },
+      {
+        "text": "Cancel",
+        "id": "",
+        "type": "button",
+        "aria": null
+      },
+      {
+        "text": "Save Invoice",
+        "id": "ivSave",
+        "type": "submit",
+        "aria": null
+      },
+      {
+        "text": "Save & Print",
+        "id": "ivSavePrint",
+        "type": "button",
+        "aria": null
+      }
+    ],
+    "text": "Customer InformationCustomerPhoneAddressPrevious Balance · current due / creditSelect an existing customer. Previous due is a balance snapshot, not new sales revenue.Invoice InformationInvoice NumberBusiness Date · Asia/DhakaReferenceMistri Reference · name / phoneTransaction type Payment-only / due collectionItemsScan / enter product barcodeAdd barcode productStock Product: stock OUT. Manual / Service Item: no stock effect. Discount applies to the invoice total.Product / non-stock itemQuantitySale priceTotalManual / Service Item · no stock effectUnit QuantityRate · BDT৳ 0.00×+ Add ItemPayment SummaryDiscount · amount in BDTPaid · use Record Payment for later receiptsPayment MethodCashBankMobile BankingNotes Intentionally accept advance / customer creditSubtotal৳ 0.00Discount৳ 0.00Invoice Amount৳ 0.00Previous Balance৳ 0.00Total Payable৳ 0.00Paid৳ 0.00Due৳ 0.00CancelSave InvoiceSave & Print"
+  }
+}

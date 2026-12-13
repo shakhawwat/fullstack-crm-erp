@@ -1,0 +1,85 @@
+{
+  "verifiedAt": "2026-10-10T17:18:48.208Z",
+  "historicalBusinessRecordsUnchanged": true,
+  "table": [
+    {
+      "invoice": "INV-1791273661502-185",
+      "metric": "Current Collectible Due",
+      "mongoDB": 2500,
+      "api": 2500,
+      "ui": 2500,
+      "result": "PASS"
+    },
+    {
+      "invoice": "INV-1791273661502-185",
+      "metric": "Invoice Amount",
+      "mongoDB": 2500,
+      "api": 2500,
+      "ui": 2500,
+      "result": "PASS"
+    },
+    {
+      "invoice": "INV-1791273661502-185",
+      "metric": "Paid",
+      "mongoDB": 0,
+      "api": 0,
+      "ui": 0,
+      "result": "PASS"
+    },
+    {
+      "invoice": "INV-1791273661502-185",
+      "metric": "Due",
+      "mongoDB": 2500,
+      "api": 2500,
+      "ui": 2500,
+      "result": "PASS"
+    }
+  ],
+  "grossSales": 2500,
+  "salesReturns": 500,
+  "netSales": 2000,
+  "dashboardAndReportMatch": true,
+  "regression": [
+    {
+      "path": "/customers/summary",
+      "status": 200
+    },
+    {
+      "path": "/stock/summary",
+      "status": 200
+    },
+    {
+      "path": "/sales-returns",
+      "status": 200
+    },
+    {
+      "path": "/banks/summary",
+      "status": 200
+    },
+    {
+      "path": "/mobile-banking/summary",
+      "status": 200
+    },
+    {
+      "path": "/mistris/summary",
+      "status": 200
+    },
+    {
+      "path": "/reports/customer-due",
+      "status": 200
+    },
+    {
+      "path": "/loans/summary",
+      "status": 200
+    },
+    {
+      "path": "/purchases/summary",
+      "status": 200
+    },
+    {
+      "path": "/suppliers/summary",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

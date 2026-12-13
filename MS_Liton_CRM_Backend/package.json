@@ -1,0 +1,27 @@
+{
+  "name": "ms-liton-traders-crm-single-app",
+  "version": "1.0.0",
+  "description": "Unified MS Liton Traders CRM: one Node.js server serving both frontend and backend API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "check": "node --check index.js && node scripts/checkBackend.js",
+    "check:backend": "node scripts/checkBackend.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.7.0",
+    "mongoose": "^8.3.2",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "businessDocumentsUnchanged": true,
+  "legacyRecordsUnchanged": true,
+  "readOnly": true,
+  "totalCompanies": 1,
+  "totalTokens": 0,
+  "mongoApiUiMatch": true,
+  "sizes": [
+    {
+      "width": 1440,
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "result": "PASS"
+    },
+    {
+      "width": 430,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

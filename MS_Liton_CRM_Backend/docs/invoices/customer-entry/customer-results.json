@@ -1,0 +1,64 @@
+{
+  "validatedAt": "2026-10-10T17:17:58.120Z",
+  "isolatedDatabase": true,
+  "productionRecordsUntouched": true,
+  "results": [
+    {
+      "name": "One-time fully paid invoice: no customer creation, zero canonical previous due, saved/printed snapshots",
+      "result": "PASS"
+    },
+    {
+      "name": "Invoice-only outstanding debt and untracked advance credit rejected without writes",
+      "result": "PASS"
+    },
+    {
+      "name": "Add to Customer List atomically creates one linked customer; canonical balance and future name/phone lookup",
+      "result": "PASS"
+    },
+    {
+      "name": "Duplicate phone and concurrent add-customer requests create no duplicate accounts",
+      "result": "PASS"
+    },
+    {
+      "name": "Failed stock/account validation rolls back new customer, invoice and ledger work",
+      "result": "PASS"
+    },
+    {
+      "name": "Customer-create permission enforced on invoice checkbox path",
+      "result": "PASS"
+    },
+    {
+      "name": "Linked create/edit snapshots preserve edited phone/address and customer master fields",
+      "result": "PASS"
+    },
+    {
+      "name": "Unlinked namesake invoice cannot resolve to or alter an existing customer account",
+      "result": "PASS"
+    },
+    {
+      "name": "Browser name/phone keyboard selection, editable snapshots, customer switching and clear-to-zero due",
+      "result": "PASS"
+    },
+    {
+      "name": "Browser duplicate-phone prompt requires explicit Use Existing Customer; typing never creates accounts",
+      "result": "PASS"
+    },
+    {
+      "name": "Browser one-time cash save succeeds; outstanding due blocked and customer list unchanged",
+      "result": "PASS"
+    },
+    {
+      "name": "Browser Add to Customer List + Save & Print creates one account and prints invoice snapshot",
+      "result": "PASS"
+    },
+    {
+      "name": "Browser Edit loads historical snapshots and never modifies customer master",
+      "result": "PASS"
+    },
+    {
+      "name": "Fractional currency one-time payment matches existing backend rounding",
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

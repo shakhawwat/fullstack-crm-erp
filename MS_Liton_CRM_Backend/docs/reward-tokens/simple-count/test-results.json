@@ -1,0 +1,73 @@
+{
+  "isolatedDatabase": true,
+  "productionUntouched": true,
+  "results": [
+    {
+      "name": "Opening 100 + 25 − 10 = 115; over-removal rejected; duplicate create/add applied once",
+      "result": "PASS"
+    },
+    {
+      "name": "Three company MongoDB/API reconciliation totals 190",
+      "result": "PASS"
+    },
+    {
+      "name": "Invalid/fractional quantities, direct balance edits, duplicate active names and changed idempotent payload rejected",
+      "result": "PASS"
+    },
+    {
+      "name": "Concurrent removals serialize safely without negative counts",
+      "result": "PASS"
+    },
+    {
+      "name": "Company edits preserve count; archive preserves history and rejects remaining stock",
+      "result": "PASS"
+    },
+    {
+      "name": "Conservative legacy count excludes claimed/redeemed/cancelled/expired; first adjustment audits opening without rewriting legacy tokens",
+      "result": "PASS"
+    },
+    {
+      "name": "Authentication and existing token permissions enforced on every mutation",
+      "result": "PASS"
+    },
+    {
+      "name": "Browser count/total reconciliation, double-submit protection and visible over-removal validation",
+      "result": "PASS"
+    },
+    {
+      "name": "Company-name search and five responsive widths pass",
+      "result": "PASS"
+    },
+    {
+      "name": "Browser Add Company, Edit and Delete/archive preserve quantity history",
+      "result": "PASS"
+    },
+    {
+      "name": "API failures display unavailable rather than fake zero; no browser exceptions",
+      "result": "PASS"
+    }
+  ],
+  "sizes": [
+    {
+      "width": 1440,
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "result": "PASS"
+    },
+    {
+      "width": 430,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

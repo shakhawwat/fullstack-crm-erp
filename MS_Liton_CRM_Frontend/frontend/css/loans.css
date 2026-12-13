@@ -1,0 +1,18 @@
+/* Loan-only additions to the existing Minimalism module styles. */
+body[data-page="loans"] #loanFilters{display:grid;grid-template-columns:minmax(180px,2fr) repeat(3,minmax(120px,1fr));gap:12px;align-items:end}
+body[data-page="loans"] #loanFilters label{font-size:.8rem;color:#64748b}
+body[data-page="loans"] #loanContent th{white-space:nowrap}
+body[data-page="loans"] #loanContent td{vertical-align:middle;white-space:nowrap}
+body[data-page="loans"] #loanContent td:last-child{min-width:230px;white-space:normal}
+body[data-page="loans"] #loanContent .module-badge.inactive{background:#fff1ed;color:#c2410c}
+body[data-page="loans"] #loanContent td:first-child{max-width:190px;white-space:normal;overflow-wrap:anywhere;font-size:.8rem;font-weight:600}
+body[data-page="loans"] .module-summary-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+body[data-page="loans"] .doc-info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+body[data-page="loans"] .doc-info div{padding:12px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px}
+body[data-page="loans"] .doc-info span{display:block;color:#64748b;font-size:.8rem}
+@media(max-width:1199px){body[data-page="loans"] .module-summary-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:767px){body[data-page="loans"] #loanFilters{grid-template-columns:1fr 1fr}body[data-page="loans"] #loanFilters input[name="search"]{grid-column:1/-1}body[data-page="loans"] .module-summary-grid{grid-template-columns:1fr 1fr}body[data-page="loans"] .doc-info{grid-template-columns:1fr 1fr}}
+@media print{body[data-page="loans"] .sidebar,body[data-page="loans"] .topbar,body[data-page="loans"] button,body[data-page="loans"] .mobile-app-nav{display:none!important}}
+body[data-page="loans"] #loanContent table{min-width:1800px}
+body[data-page="loans"] #loanContent th:first-child,body[data-page="loans"] #loanContent td:first-child{width:225px;min-width:225px}
+body[data-page="loans"] #loanContent td:nth-child(2){min-width:200px;max-width:240px;white-space:normal;overflow-wrap:anywhere}

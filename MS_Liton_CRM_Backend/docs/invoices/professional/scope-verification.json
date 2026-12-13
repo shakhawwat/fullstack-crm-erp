@@ -1,0 +1,13 @@
+{
+  "verifiedAt": "2026-10-10T16:10:45.133Z",
+  "changedExistingFiles": [
+    "frontend/css/invoices.css",
+    "frontend/invoices.html",
+    "frontend/js/invoices.js",
+    "routes/invoiceRoutes.js",
+    "utils/invoiceService.js"
+  ],
+  "unrelatedModulesUnchanged": true,
+  "stockReturnRewardAccountEnginesUnchanged": true,
+  "paymentCollectibleFormulaPreservedAndShared": true
+}

@@ -1,0 +1,23 @@
+{
+  "changedRuntimeFiles": [
+    "frontend/invoices.html",
+    "frontend/css/invoice-reference-active.css",
+    "frontend/js/invoices.js",
+    "routes/customerRoutes.js",
+    "routes/invoiceRoutes.js",
+    "models/invoice.js",
+    "utils/invoiceService.js"
+  ],
+  "salesReturnSourceUnchanged": true,
+  "stockAndMistriSourceUnchanged": true,
+  "printLayoutSourceUnchanged": true,
+  "finalSourceHashes": {
+    "frontend/invoices.html": "287e5f16f5486da77ba19adc35be5ab6aadcf090b2fa235210cfc4d697dbb6f9",
+    "frontend/css/invoice-reference-active.css": "71a1d833ffb8523e322b8080a46137c00ed2d16a2941f0b80520205eb9a78ba1",
+    "frontend/js/invoices.js": "dd2c4f9ebeae646eb922cabbea03a13a2a90029d2aa4aaf00d10183208be07b5",
+    "routes/customerRoutes.js": "1bfc15280e76629675b16afe9e9a8fa9e644a9a3c1ec57ef2a9ce72b66cf2155",
+    "routes/invoiceRoutes.js": "f964d3a8040b5d6d757bb20a5c591d6473fafb5ecf47d5d6a4187f0ea2f0f4b4",
+    "models/invoice.js": "7985dc7dac23627d5756fecd5f44ec3f6ee06e1aa06c9ae094bd920f18495cfe",
+    "utils/invoiceService.js": "bf51e0df45289cbd9ed78d34604b0a9d9dccd956c0cc5c6151216607ccfc66e1"
+  }
+}

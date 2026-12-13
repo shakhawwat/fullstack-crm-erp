@@ -1,0 +1,42 @@
+/* Directory cards only; profile forms and shared CRM cards retain their styles. */
+#mistrisList{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px!important;align-items:stretch;max-width:1380px;margin-inline:auto}
+#mistrisList .mistri-profile-card{display:flex!important;flex-direction:column;align-items:stretch!important;gap:0!important;min-width:0;padding:20px!important;border:1px solid #dce5ef!important;border-radius:14px!important;background:#fff!important;box-shadow:0 2px 3px #0f172a06!important;overflow:hidden;transform:none!important}
+#mistrisList .mistri-profile-card::before{display:block;position:absolute;inset:0 0 auto;height:72px;background:linear-gradient(110deg,#e5edfc,#e7f5ee);pointer-events:none}
+#mistrisList .mistri-profile-top{margin:0;padding:0;min-height:60px;gap:14px;background:transparent;align-items:center}
+#mistrisList .avatar-circle{width:48px!important;height:48px!important;border-radius:50%!important;overflow:hidden}
+#mistrisList .avatar-circle img{width:100%;height:100%;object-fit:cover}
+#mistrisList .mistri-profile-title{min-width:0}
+#mistrisList .mistri-profile-title h3{font-size:17px!important;font-weight:800!important;line-height:1.3;overflow-wrap:anywhere}
+#mistrisList .mistri-profile-title p{font-size:12px;font-weight:600;line-height:1.35;margin:3px 0 0;color:#69809c;overflow-wrap:anywhere}
+#mistrisList .mistri-profile-top>.d-flex{flex-shrink:0}
+#mistrisList .mistri-profile-top .status-badge{padding:3px 9px;border:0!important;border-radius:999px!important;background:#e9fff7;color:#008c77;line-height:1.2;font-size:12px}
+#mistrisList .mistri-profile-top .bi-star-fill{color:#008c77!important}
+#mistrisList .mistri-profile-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:54px}
+#mistrisList .mistri-profile-stats>div{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:72px;padding:10px 5px;background:#f7f9fc;border:1px solid #dce6f2;border-radius:10px;box-shadow:0 10px 20px #0f172a03}
+#mistrisList .mistri-profile-stats span{font-size:11px;font-weight:700;color:#6a7e99;letter-spacing:.02em}
+#mistrisList .mistri-profile-stats strong{font-size:18px;font-weight:800;color:#081b30;margin-top:5px;overflow-wrap:anywhere}
+#mistrisList .mistri-profile-card .meta{display:grid!important;grid-template-columns:auto minmax(0,1fr);gap:12px!important;margin:46px 0 0!important;font-size:12px!important;font-weight:600;line-height:1.5;color:#6b809a!important}
+#mistrisList .mistri-profile-card .meta span{align-items:flex-start!important;min-width:0;overflow-wrap:anywhere}
+#mistrisList .mistri-profile-card .meta i{color:#7d97b7!important;flex-shrink:0}
+#mistrisList .mistri-doc-row{display:grid;grid-template-columns:repeat(2,minmax(0,132px));gap:10px;margin-top:36px}
+#mistrisList .doc-thumb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-width:0;width:100%;height:98px;padding:12px;border:1px solid #dce6f2;border-radius:7px;background:#f0f5fa;color:#263b53;box-shadow:0 10px 20px #0f172a04;overflow:hidden}
+#mistrisList .doc-thumb i{font-size:22px;line-height:1;color:#7690ae}
+#mistrisList .doc-thumb span{font-size:11px;font-weight:700;line-height:1.5;padding:0;max-width:100px;text-align:center}
+#mistrisList .doc-thumb img{width:100%;height:56px;object-fit:contain}
+#mistrisList .doc-thumb:not(.empty-doc){gap:4px}
+#mistrisList .card-actions{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:6px!important;margin-top:auto!important;padding-top:40px}
+#mistrisList .mistri-action-line{display:flex;flex-wrap:wrap;gap:6px}
+#mistrisList .mistri-action-line:empty{display:none}
+#mistrisList .card-actions .btn{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;width:auto!important;height:auto!important;min-height:34px!important;padding:6px 10px!important;border-radius:6px!important;font-size:12px!important;font-weight:600!important;line-height:1.5;white-space:normal;box-shadow:none!important}
+#mistrisList .btn-outline-dark{color:#172c43!important;background:#fff!important;border-color:#293440!important}
+#mistrisList .btn-info{color:#071d30!important;background:#07c6e8!important;border-color:#07c6e8!important}
+#mistrisList .btn-success{color:#fff!important;background:#10b981!important;border-color:#10b981!important}
+#mistrisList .btn-warning{color:#071522!important;background:#ffc400!important;border-color:#ffc400!important}
+#mistrisList .btn-outline-primary{color:#172c43!important;background:#fff!important;border-color:#dce5ef!important}
+#mistrisList .btn-outline-danger{color:#ff2543!important;background:#fff!important;border-color:#ff2543!important}
+#mistrisList .btn:focus-visible{outline:3px solid #8ab6ff;outline-offset:2px}
+#mistriLoadMoreBox{grid-column:1/-1}
+@media(max-width:1199px){#mistrisList{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:767px){#mistrisList{grid-template-columns:minmax(0,1fr)!important;max-width:460px}#mistrisList .mistri-profile-card{padding:20px!important}}
+
+#mistrisList .card-actions .btn-info,#mistrisList .card-actions .btn-success{padding-inline:12px!important}

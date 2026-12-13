@@ -1,0 +1,67 @@
+{
+  "rendering": "Existing renderInvoiceFullPage invoked only inside isolated browser; routing/controller files unchanged",
+  "inventoryUnchanged": true,
+  "columns": [
+    "SL",
+    "PRODUCT SEARCH / SELECT",
+    "BRAND",
+    "CATEGORY",
+    "COLOR / CODE",
+    "SIZE / LITRE",
+    "STOCK",
+    "QTY",
+    "BUY RATE",
+    "SALE PRICE",
+    "DISCOUNT",
+    "TOTAL",
+    "ACTION"
+  ],
+  "sizes": [
+    {
+      "width": 1920,
+      "columns": 13,
+      "saveAccessible": true,
+      "outerOverflow": false
+    },
+    {
+      "width": 1440,
+      "columns": 13,
+      "saveAccessible": true,
+      "outerOverflow": false
+    },
+    {
+      "width": 1366,
+      "columns": 13,
+      "saveAccessible": true,
+      "outerOverflow": false
+    },
+    {
+      "width": 1024,
+      "columns": 13,
+      "saveAccessible": true,
+      "outerOverflow": false
+    },
+    {
+      "width": 768,
+      "columns": 13,
+      "saveAccessible": true,
+      "outerOverflow": false
+    },
+    {
+      "width": 430,
+      "columns": 13,
+      "saveAccessible": true,
+      "outerOverflow": false
+    },
+    {
+      "width": 390,
+      "columns": 13,
+      "saveAccessible": true,
+      "outerOverflow": false
+    }
+  ],
+  "addRemoveWorking": true,
+  "calculationPreviewUnchanged": true,
+  "consoleErrors": [],
+  "productionMutationRequests": []
+}

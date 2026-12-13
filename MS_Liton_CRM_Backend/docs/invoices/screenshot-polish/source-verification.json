@@ -1,0 +1,7 @@
+{
+  "existingSourceChanged": [
+    "frontend/invoices.html"
+  ],
+  "newStylesheet": "frontend/css/invoice-screenshot-polish.css",
+  "allJavascriptBackendModelsSharedStylesUnchanged": true
+}

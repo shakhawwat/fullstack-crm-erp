@@ -1,0 +1,62 @@
+{
+  "allOriginalInputsPreserved": true,
+  "sizes": [
+    {
+      "width": 1920,
+      "columns": 13,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 1440,
+      "columns": 13,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 1366,
+      "columns": 13,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 1024,
+      "columns": 13,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 768,
+      "columns": 13,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 430,
+      "columns": 13,
+      "outerOverflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 390,
+      "columns": 13,
+      "outerOverflow": false,
+      "saveVisible": true
+    }
+  ],
+  "preview": {
+    "Subtotal": 1000,
+    "Discount": 100,
+    "Previous Balance": 0,
+    "Total Payable": 900,
+    "Paid": 500,
+    "Due": 400,
+    "Invoice Amount": 900
+  },
+  "addRemoveWorking": true,
+  "bankAndMobileAccountsVisible": true,
+  "addCustomerModalWorks": true,
+  "backWorks": true,
+  "consoleErrors": [],
+  "productionMutationRequests": []
+}

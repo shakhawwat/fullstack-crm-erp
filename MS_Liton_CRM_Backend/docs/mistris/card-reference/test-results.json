@@ -1,0 +1,75 @@
+{
+  "isolatedDatabase": true,
+  "results": [
+    {
+      "name": "Server search retains matching real records",
+      "result": "PASS"
+    },
+    {
+      "name": "Pagination loads 25 distinct records without duplicate cards",
+      "result": "PASS"
+    },
+    {
+      "name": "All cards show real API identity, rating, memo count, points and outstanding reward",
+      "result": "PASS"
+    },
+    {
+      "name": "All six actions open existing flows for each of three distinct card IDs; repeated rendering triggers one action per click",
+      "result": "PASS"
+    },
+    {
+      "name": "User uses existing login creation for each correct Mistri",
+      "result": "PASS"
+    },
+    {
+      "name": "Actual stored avatar/NID images load and existing NID preview opens",
+      "result": "PASS"
+    },
+    {
+      "name": "Seven responsive sizes: three/two/one columns, long text contained and six actions accessible",
+      "result": "PASS"
+    },
+    {
+      "name": "Existing permission gates preserve view-only Profile and hide restricted actions",
+      "result": "PASS"
+    }
+  ],
+  "sizes": [
+    {
+      "width": 1920,
+      "columns": 3,
+      "result": "PASS"
+    },
+    {
+      "width": 1440,
+      "columns": 3,
+      "result": "PASS"
+    },
+    {
+      "width": 1366,
+      "columns": 3,
+      "result": "PASS"
+    },
+    {
+      "width": 1024,
+      "columns": 2,
+      "result": "PASS"
+    },
+    {
+      "width": 768,
+      "columns": 2,
+      "result": "PASS"
+    },
+    {
+      "width": 430,
+      "columns": 1,
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "columns": 1,
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

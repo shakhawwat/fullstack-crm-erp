@@ -1,0 +1,17 @@
+{
+  "account": "safed@gmail.com",
+  "operation": "created",
+  "role": "Admin",
+  "status": "Active",
+  "userType": "staff",
+  "loginEndpoint": "/api/auth/login",
+  "loginSuccess": true,
+  "permissionCount": 116,
+  "dashboardOpens": true,
+  "mistriPortalUsed": false,
+  "passwordHashed": true,
+  "bcryptRounds": 10,
+  "exactlyOneMatchingAccount": true,
+  "otherUsersUnchanged": true,
+  "rolesUnchanged": true
+}

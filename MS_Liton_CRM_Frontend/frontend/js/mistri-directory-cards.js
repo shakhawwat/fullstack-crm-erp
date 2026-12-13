@@ -1,0 +1,10 @@
+// Directory-only lazy NID loading through the existing read-only profile API.
+(()=>{
+ const list=document.getElementById('mistrisList');if(!list)return;
+ const profiles=new Map(),pending=new Set(),queue=[];let active=0;
+ function paint(card,m){if(!card.isConnected)return;const row=card.querySelector('.mistri-doc-row');if(row)row.innerHTML=mistriDocumentThumb(getMistriNidFrontPhoto(m),'NID Front')+mistriDocumentThumb(getMistriNidBackPhoto(m),'NID Back');}
+ async function drain(){while(active<3&&queue.length){const card=queue.shift(),id=card.dataset.mistriId;active++;(async()=>{try{const response=await api('/mistris/'+encodeURIComponent(id)),m=response?.data||response?.result||response;if(String(idOf(m))!==id)throw new Error('Mistri image response mismatch');profiles.set(id,m);saveMistriImageCache(m,{profilePhoto:getMistriProfilePhoto(m),nidFrontPhoto:getMistriNidFrontPhoto(m),nidBackPhoto:getMistriNidBackPhoto(m)});for(const current of list.querySelectorAll('[data-mistri-id]'))if(current.dataset.mistriId===id)paint(current,m);}catch{for(const current of list.querySelectorAll('[data-mistri-id]'))if(current.dataset.mistriId===id)current.querySelectorAll('.empty-doc span').forEach((s,i)=>{s.textContent=(i?'NID Back':'NID Front')+' unavailable';});}finally{pending.delete(id);active--;drain();}})();}}
+ const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;observer.unobserve(entry.target);const card=entry.target,id=card.dataset.mistriId;if(profiles.has(id)){paint(card,profiles.get(id));continue;}if(pending.has(id))continue;pending.add(id);queue.push(card);}drain();},{rootMargin:'150px'});
+ function scan(){for(const card of list.querySelectorAll('[data-mistri-id]')){if(card.dataset.nidObserved)continue;card.dataset.nidObserved='1';if(profiles.has(card.dataset.mistriId)){paint(card,profiles.get(card.dataset.mistriId));continue;}card.querySelectorAll('.empty-doc span').forEach((s,i)=>{s.textContent='Loading '+(i?'NID Back':'NID Front')+'…';});observer.observe(card);}}
+ new MutationObserver(scan).observe(list,{childList:true});scan();
+})();

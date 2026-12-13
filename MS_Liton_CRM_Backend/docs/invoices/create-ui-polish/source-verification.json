@@ -1,0 +1,7 @@
+{
+  "existingFilesChanged": [
+    "frontend/invoices.html"
+  ],
+  "newStylesheet": "frontend/css/invoice-create-polish.css",
+  "javascriptBackendModelsAndConfigurationUnchanged": true
+}
