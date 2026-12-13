@@ -1,8 +1,16 @@
 # Full-Stack CRM & ERP System
 
-\<p align="center">   \<strong>Production-oriented business management platform for Sales, Inventory, Finance, HR, Loans, Rewards, Reporting, and Role-Based Administration.\</strong> \</p>
+<p align="center">
+  <strong>Production-oriented business management platform for Sales, Inventory, Finance, HR, Loans, Rewards, Reporting, and Role-Based Administration.</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" alt="Node.js">   \<img src="[https://img.shields.io/badge/Express.js-4.x-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-4.x-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express">   \<img src="[https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB">   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" alt="Docker"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express.js-4.x-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
+  <img src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+</p>
 
 ---
 
@@ -117,17 +125,17 @@ Supports:
 
 Features include:
 
-- multiple accounts;
-- Credit / Debit transactions;
-- Cash In;
-- Cash Out;
-- Send Money;
-- Receive Money;
-- Payment;
-- Refund;
-- Adjustment;
-- transaction charge tracking;
-- balance-after transaction history.
+- multiple accounts
+- Credit / Debit transactions
+- Cash In
+- Cash Out
+- Send Money
+- Receive Money
+- Payment
+- Refund
+- Adjustment
+- transaction charge tracking
+- balance-after transaction history
 
 ---
 
@@ -152,20 +160,20 @@ OTHER
 
 Loan functionality includes:
 
-- principal amount;
-- fixed interest;
-- percentage interest;
-- maturity date;
-- installment scheduling;
-- Cash payments;
-- Bank payments;
-- Mobile Banking payments;
-- loan statements;
-- repayment history;
-- transaction reversal;
-- cancellation;
-- audit history;
-- idempotent loan operations.
+- principal amount
+- fixed interest
+- percentage interest
+- maturity date
+- installment scheduling
+- Cash payments
+- Bank payments
+- Mobile Banking payments
+- loan statements
+- repayment history
+- transaction reversal
+- cancellation
+- audit history
+- idempotent loan operations
 
 ---
 
@@ -365,7 +373,6 @@ Administrative roles receive full system access.
 
 ```mermaid
 flowchart TB
-
     USER[User / Administrator]
     USER --> UI[HTML / CSS / JavaScript Frontend]
 
@@ -414,19 +421,18 @@ The application uses **MongoDB + Mongoose**.
 
 It combines:
 
-- referenced MongoDB documents;
-- embedded transaction snapshots;
-- financial ledger collections;
-- stock-movement history;
-- audit records;
-- idempotency records;
-- indexed operational collections.
+- referenced MongoDB documents
+- embedded transaction snapshots
+- financial ledger collections
+- stock-movement history
+- audit records
+- idempotency records
+- indexed operational collections
 
 ## Main Relationships
 
 ```mermaid
 erDiagram
-
     CUSTOMER ||--o{ INVOICE : creates
     MISTRI ||--o{ INVOICE : referenced_by
 
@@ -506,24 +512,24 @@ Event
 
 # Technology Stack
 
-| Layer             | Technology         |
-| ----------------- | ------------------ |
-| Frontend          | HTML5              |
-| Styling           | CSS3               |
-| Client Logic      | Vanilla JavaScript |
-| Backend           | Node.js            |
-| Framework         | Express.js         |
-| Database          | MongoDB            |
-| ODM               | Mongoose           |
-| Authentication    | JWT                |
-| Password Security | bcryptjs           |
-| File Upload       | Multer             |
-| Configuration     | dotenv             |
-| API               | REST               |
-| Containerization  | Docker             |
-| Container Runtime | Docker Compose     |
-| Version Control   | Git                |
-| Repository        | GitHub             |
+| Layer | Technology |
+| --- | --- |
+| Frontend | HTML5 |
+| Styling | CSS3 |
+| Client Logic | Vanilla JavaScript |
+| Backend | Node.js |
+| Framework | Express.js |
+| Database | MongoDB |
+| ODM | Mongoose |
+| Authentication | JWT |
+| Password Security | bcryptjs |
+| File Upload | Multer |
+| Configuration | dotenv |
+| API | REST |
+| Containerization | Docker |
+| Container Runtime | Docker Compose |
+| Version Control | Git |
+| Repository | GitHub |
 
 ---
 
@@ -533,12 +539,10 @@ Event
 fullstack-crm-erp/
 │
 ├── MS_Liton_CRM_Frontend/
-│   │
 │   └── frontend/
 │       ├── assets/
 │       ├── css/
 │       ├── js/
-│       │
 │       ├── index.html
 │       ├── dashboard.html
 │       ├── customers.html
@@ -560,7 +564,6 @@ fullstack-crm-erp/
 │       └── settings.html
 │
 ├── MS_Liton_CRM_Backend/
-│   │
 │   ├── config/
 │   ├── controllers/
 │   ├── middleware/
@@ -569,7 +572,6 @@ fullstack-crm-erp/
 │   ├── scripts/
 │   ├── utils/
 │   ├── docs/
-│   │
 │   ├── index.js
 │   ├── package.json
 │   ├── package-lock.json
@@ -632,7 +634,6 @@ For the complete endpoint map, see:
 
 ```mermaid
 flowchart LR
-
     CUSTOMER[Customer]
     PRODUCT[Product]
 
@@ -659,7 +660,6 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-
     PURCHASE[Purchase]
     PURCHASE -->|IN| MOVEMENT[Stock Movement]
 
@@ -681,7 +681,6 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-
     LOAN[Loan]
     LOAN --> PAYMENT[Loan Payment]
 
@@ -702,23 +701,23 @@ flowchart LR
 
 Security controls include:
 
-- JWT authentication;
-- bcrypt password hashing;
-- environment-based secret management;
-- protected routes;
-- granular permissions;
-- role validation;
-- hidden password fields;
-- MongoDB connection validation;
-- CORS configuration;
-- body-size limits;
-- disabled Express `x-powered-by`;
-- ObjectId validation;
-- schema-level enums;
-- numeric validation;
-- unique identifiers;
-- transaction-aware business operations;
-- idempotency records for critical workflows.
+- JWT authentication
+- bcrypt password hashing
+- environment-based secret management
+- protected routes
+- granular permissions
+- role validation
+- hidden password fields
+- MongoDB connection validation
+- CORS configuration
+- body-size limits
+- disabled Express `x-powered-by`
+- ObjectId validation
+- schema-level enums
+- numeric validation
+- unique identifiers
+- transaction-aware business operations
+- idempotency records for critical workflows
 
 Sensitive values must never be committed to Git.
 
@@ -762,13 +761,8 @@ ADMIN_FORCE_RESET=false
 
 ```bash
 git clone https://github.com/shakhawwat/fullstack-crm-erp.git
-```
-
-```bash
 cd fullstack-crm-erp
 ```
-
----
 
 ## 2. Prepare Unified Runtime
 
@@ -780,23 +774,17 @@ Copy the frontend package:
 cp -r MS_Liton_CRM_Frontend/frontend MS_Liton_CRM_Backend/frontend
 ```
 
----
-
 ## 3. Enter Backend
 
 ```bash
 cd MS_Liton_CRM_Backend
 ```
 
----
-
 ## 4. Install Dependencies
 
 ```bash
 npm install
 ```
-
----
 
 ## 5. Configure Environment
 
@@ -805,8 +793,6 @@ cp .env.example .env
 ```
 
 Update the MongoDB URI, JWT secret, and administrator credentials.
-
----
 
 ## 6. Start Application
 
@@ -822,15 +808,11 @@ Production:
 npm start
 ```
 
----
-
 ## Application URL
 
 ```text
 http://localhost:5000
 ```
-
----
 
 ## Health Check
 
@@ -919,30 +901,30 @@ Example:
 
 This project demonstrates practical implementation of:
 
-- full-stack business application development;
-- REST API architecture;
-- MongoDB schema design;
-- transaction-oriented business logic;
-- financial ledger modeling;
-- inventory movement architecture;
-- RBAC and permission systems;
-- loan lifecycle management;
-- operational reporting;
-- idempotent business workflows;
-- historical transaction snapshots;
-- Dockerized deployment;
-- same-origin frontend/backend deployment;
-- modular backend architecture.
+- full-stack business application development
+- REST API architecture
+- MongoDB schema design
+- transaction-oriented business logic
+- financial ledger modeling
+- inventory movement architecture
+- RBAC and permission systems
+- loan lifecycle management
+- operational reporting
+- idempotent business workflows
+- historical transaction snapshots
+- Dockerized deployment
+- same-origin frontend/backend deployment
+- modular backend architecture
 
 ---
 
 # Documentation
 
-| Document                                    | Description                                                               |
-| ------------------------------------------- | ------------------------------------------------------------------------- |
-| [System Architecture](docs/ARCHITECTURE.md) | Complete frontend, backend, security, module and deployment architecture  |
-| [Database Design](docs/DATABASE_DESIGN.md)  | MongoDB models, entity relationships, ledgers and data-integrity strategy |
-| [API Modules](docs/API_MODULES.md)          | REST API structure and module endpoint documentation                      |
+| Document | Description |
+| --- | --- |
+| [System Architecture](docs/ARCHITECTURE.md) | Complete frontend, backend, security, module and deployment architecture |
+| [Database Design](docs/DATABASE_DESIGN.md) | MongoDB models, entity relationships, ledgers and data-integrity strategy |
+| [API Modules](docs/API_MODULES.md) | REST API structure and module endpoint documentation |
 
 ---
 
@@ -975,8 +957,6 @@ MongoDB
 
 # Project Status
 
-The platform includes implemented modules for:
-
 - ✅ Authentication
 - ✅ Customers
 - ✅ Sales & Invoice
@@ -1006,16 +986,16 @@ The platform includes implemented modules for:
 
 Potential future enhancements:
 
-- automated CI/CD;
-- automated API test suite;
-- OpenAPI / Swagger specification;
-- automated database backup strategy;
-- Redis caching;
-- background job processing;
-- audit-event centralization;
-- analytics dashboard expansion;
-- automated deployment pipelines;
-- optional React-based frontend migration.
+- automated CI/CD
+- automated API test suite
+- OpenAPI / Swagger specification
+- automated database backup strategy
+- Redis caching
+- background job processing
+- audit-event centralization
+- analytics dashboard expansion
+- automated deployment pipelines
+- optional React-based frontend migration
 
 ---
 
@@ -1048,6 +1028,6 @@ GitHub: [github.com/shakhawwat](https://github.com/shakhawwat)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Full-Stack CRM & ERP — Business Operations, Inventory, Finance, HR and Reporting in One Platform.\</strong>
-\</p>
+<p align="center">
+  <strong>Full-Stack CRM & ERP — Business Operations, Inventory, Finance, HR and Reporting in One Platform.</strong>
+</p>
